@@ -44,6 +44,13 @@ Formato: capa com dor + print, problema, consequência, virada, duas telas da so
 34. ~~(Black) 3 dias grátis sem cartão e o que testar em cada um: dia 1 manda o cronograma, dia 2 faz a revisão e os flashcards, dia 3 monta a semana com o mentor de IA. Preço do site. Prints: planos, cronograma, cartoes_ia, assistente~~ *(saiu em 27/11)*
 35. ~~(nicho) Simulado com a turma do internato no sábado de folga, e o ranking da sala depois. Capa: "Sábado, 8h, a turma do internato fazendo o mesmo simulado". Prints: hoje, foco (ranking desenhado), bloco `questao`~~ *(saiu em 28/11)*
 36. ~~(pra salvar) Dezembro com festa, viagem e plantão: o que marcar na agenda (com o Google Agenda) antes do mês começar. Lista inteira no slide 2. Prints: rotina, revisoes, assistente~~ *(saiu em 29/11)*
+37. (nicho) Prova do fim do rodízio na sexta e 4 dias pra revisar só o que vai cair: as revisões da área, o caderno de erros e o mentor de IA montando os 4 dias. Capa: "Segunda, 7h, prova do rodízio de Clínica na sexta". Prints: revisoes, hoje, assistente. Em 30/11 ainda fecha com o slide da Black
+38. (pra salvar) Semana da prova de residência: o que revisar nos últimos 7 dias (revisões que vencem na semana, caderno de erros, provas antigas comentadas, flashcards do dia, hora de dormir). Capa: "Prova no domingo e ainda tem tema parado". Lista inteira no slide 2. Prints: hoje, revisoes, materias
+39. Errou a questão e o gabarito só diz a letra: as provas comentadas e a errada indo pro caderno de erros. Capa: "Errou, viu a letra certa e continua sem entender". Bloco `questao` desenhado com o comentário. Prints: materias, revisoes, hoje
+40. (nicho, pra salvar) Férias do internato e as áreas paradas antes de janeiro (ver no desempenho as mais fracas, pôr no ciclo clínico, revisões curtas todo dia, flashcards das aulas paradas, folga marcada na agenda). Capa: "Férias do internato e Pediatria parada desde o 3º ano". Lista inteira no slide 2. Prints: cronograma, revisoes, cartoes_ia
+41. Sexta, saiu do plantão e o fim de semana é o único tempo pra estudar: o Foco com pomodoro e as sessões registradas. Capa: "Sexta, 19h, saiu do plantão e o estudo ficou pro fim de semana". Prints: foco, hoje, rotina
+42. (nicho) Saiu a escala do internato de janeiro e a semana precisa mudar: escala na agenda, Google Agenda e o mentor de IA refazendo a semana. Capa: "Saiu a escala de janeiro e caiu plantão em todo fim de semana". Prints: rotina, assistente, cronograma
+43. (pra salvar) Domingo à noite, os 5 números pra olhar antes de montar a semana (horas líquidas, revisões vencidas, questões feitas, dias seguidos, área com mais erro no desempenho). Capa: "Domingo, 21h, e a semana que vem ainda em branco". Lista inteira no slide 2, bloco `barras` pro desempenho por área. Prints: hoje, revisoes, assistente
 
 ## Reels (14:55)
 
@@ -154,3 +161,10 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 34. ~~A1 · (Black) Eu na **Black Friday** fechando o **anual** do **Cadência Med** por **R$ 25 por mês** enquanto a turma discute o que comprar. Tela: planos. Legenda: "Marca quem tá no carrinho desde cedo"~~ *(saiu em 27/11)*
 35. ~~A2 · (nicho) POV: sábado 8h e a turma do internato toda no mesmo simulado. Abre na cena, carimbo "A TURMA TODA" aos 2 s, aos 4 s o ranking da sala do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 28/11)*
 36. ~~A1 · Minha mãe perguntando o que eu vou fazer em **dezembro** e eu mostrando a **agenda** do **Cadência Med**. Tela: rotina. Legenda: "Marca quem já tem plantão no Natal"~~ *(saiu em 29/11)*
+37. A2 · POV: domingo 23h, montando o cronograma de dezembro na mão de novo. Abre na cena, carimbo "DE NOVO" aos 2 s, aos 4 s o cronograma pronto do Cadência Med. Fecha repetindo a primeira frase (em 30/11 com "Manda BLACK no direct")
+38. A1 · Eu na **semana da prova** perguntando pro **mentor de IA** do Cadência Med o que priorizar. Tela: assistente. Legenda: "Marca quem tem prova em dezembro"
+39. A2 · (nicho) POV: acabou o 5º ano e o 6º começa com internato e ENAMED juntos. Abre na cena, carimbo "6º ANO" aos 2 s, aos 4 s o cronograma do Cadência Med com ciclo clínico e residência juntos. Fecha repetindo a primeira frase
+40. A1 · Eu no **primeiro dia de férias** jurando descansar e o **Cadência Med** com 3 revisões. Tela: revisoes. Legenda: "Marca quem já entrou de férias"
+41. A2 · POV: sexta 19h, saiu do plantão e a turma chamando pro bar. Abre na cena, carimbo "SEXTA 19H" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos antes de sair. Fecha repetindo a primeira frase
+42. A1 · (nicho) Minha avó no Natal perguntando do **ENAMED** e eu mostrando o **Cadência Med**. Tela: cronograma (ciclo clínico). Legenda: "Marca quem vai ouvir essa pergunta no Natal"
+43. A2 · POV: domingo 21h e você descobre quanto estudou de verdade na semana. Abre na cena, carimbo "DE VERDADE" aos 2 s, aos 4 s a tela Hoje do Cadência Med com o tempo da semana. Fecha repetindo a primeira frase
