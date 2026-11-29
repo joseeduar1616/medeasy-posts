@@ -1,0 +1,100 @@
+{
+  "id": "2026-11-29-dezembro-agenda",
+  "legenda": "Dezembro tem festa, viagem e plantão. E a revisão? 🎄\n\nO mês começa e cada semana vira outra coisa: confraternização da turma, plantão no feriado, viagem pra casa da família. A revisão que vence no meio disso passa sem ninguém ver, e em janeiro parece que você nunca estudou aquilo.\n\nO jeito é marcar tudo antes do dia 1: plantões, viagens, dias de folga, as revisões que vencem e quantas horas por semana dá pra estudar de verdade. No Cadência Med a agenda junta plantão, estudo e aula, liga com o Google Agenda, mostra as revisões com a data e o mentor de IA ajuda a encaixar a semana da viagem.\n\nSalva esse post pra montar dezembro hoje e manda pra quem já tem plantão no Natal 📌\n\nQuantos plantões você tem em dezembro? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #dezembro\n\nBlack Friday: anual por R$ 300 (R$ 25 por mês). Manda BLACK no direct",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "DEZEMBRO",
+      "titulo": "DEZEMBRO TEM FESTA, VIAGEM E PLANTÃO. {g}E A REVISÃO?{/g}",
+      "texto": "Marque tudo na agenda <b>antes do mês começar</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "ANTES DO DIA 1",
+      "titulo": "O QUE MARCAR {g}ANTES DE DEZEMBRO{/g}",
+      "texto": "Cinco coisas, <b>uma vez só</b>, e o mês fica no lugar.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Agenda de dezembro",
+        "itens": [
+          {"titulo": "Plantões", "sub": "dia e horário de cada um, até o do Natal", "selo": "1", "cor": "#F2557A"},
+          {"titulo": "Viagens", "sub": "ida, volta e os dias fora de casa", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Dias de folga", "sub": "festa e descanso também entram", "selo": "3", "cor": "#C9C3DE"},
+          {"titulo": "Revisões que vencem", "sub": "o que volta no meio do mês", "selo": "4", "cor": "#2DD4A0"},
+          {"titulo": "Horas por semana", "sub": "o que dá pra estudar de verdade", "selo": "5", "cor": "#A86BFF"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "SEM MARCAR",
+      "titulo": "A REVISÃO VENCE {g}NO MEIO DA FESTA{/g}",
+      "texto": "E em janeiro <b>parece que você nunca estudou aquilo</b>.",
+      "ui": {
+        "tipo": "semana",
+        "titulo": "Uma semana de dezembro",
+        "dias": [
+          {"d": "SEG", "blocos": [{"t": "Plantão 12h", "cor": "#F2557A"}]},
+          {"d": "TER", "blocos": [{"t": "Revisão?", "cor": "#2DD4A0"}]},
+          {"d": "QUA", "blocos": [{"t": "Festa", "cor": "#F5A524"}]},
+          {"d": "QUI", "blocos": [{"t": "Viagem", "cor": "#46D9F5"}]},
+          {"d": "SEX", "blocos": [{"t": "Viagem", "cor": "#46D9F5"}]},
+          {"d": "SÁB", "blocos": [{"t": "Família", "cor": "#C9C3DE"}]},
+          {"d": "DOM", "blocos": [{"t": "Plantão 12h", "cor": "#F2557A"}]}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "AGENDA",
+      "titulo": "PLANTÃO, ESTUDO E AULA {g}NA MESMA SEMANA{/g}",
+      "texto": "No Cadência Med você monta a semana e liga com o <b>Google Agenda</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "center", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "COM DATA",
+      "titulo": "AS REVISÕES {g}JÁ TÊM DIA{/g}",
+      "texto": "A escada mostra o que volta: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MENTOR DE IA",
+      "tag": "SEMANA DA VIAGEM",
+      "titulo": "PERGUNTE {g}COMO ENCAIXAR{/g}",
+      "texto": "O mentor de IA olha o seu painel e diz <b>o que priorizar na semana</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "top", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "BLACK FRIDAY",
+      "tag": "SALVA PRA DEZEMBRO",
+      "titulo": "SALVA E {g}MONTA DEZEMBRO HOJE{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Agenda da semana", "texto": "plantão, estudo e aula juntos"},
+          {"titulo": "Google Agenda", "texto": "a semana no seu calendário"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Mentor de IA", "texto": "o que priorizar na semana"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "BLACK FRIDAY · MANDA BLACK NO DIRECT"
+    }
+  ]
+}
