@@ -153,4 +153,4 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 33. ~~A2 · POV: terminou a prova antiga e só conferiu o gabarito. Abre na cena, carimbo "SÓ O GABARITO" aos 2 s, aos 4 s o caderno de erros com a escada de revisão do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 26/11)*
 34. ~~A1 · (Black) Eu na **Black Friday** fechando o **anual** do **Cadência Med** por **R$ 25 por mês** enquanto a turma discute o que comprar. Tela: planos. Legenda: "Marca quem tá no carrinho desde cedo"~~ *(saiu em 27/11)*
 35. ~~A2 · (nicho) POV: sábado 8h e a turma do internato toda no mesmo simulado. Abre na cena, carimbo "A TURMA TODA" aos 2 s, aos 4 s o ranking da sala do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 28/11)*
-36. A1 · Minha mãe perguntando o que eu vou fazer em **dezembro** e eu mostrando a **agenda** do **Cadência Med**. Tela: rotina. Legenda: "Marca quem já tem plantão no Natal"
+36. ~~A1 · Minha mãe perguntando o que eu vou fazer em **dezembro** e eu mostrando a **agenda** do **Cadência Med**. Tela: rotina. Legenda: "Marca quem já tem plantão no Natal"~~ *(saiu em 29/11)*
