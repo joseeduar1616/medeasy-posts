@@ -161,7 +161,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 34. ~~A1 · (Black) Eu na **Black Friday** fechando o **anual** do **Cadência Med** por **R$ 25 por mês** enquanto a turma discute o que comprar. Tela: planos. Legenda: "Marca quem tá no carrinho desde cedo"~~ *(saiu em 27/11)*
 35. ~~A2 · (nicho) POV: sábado 8h e a turma do internato toda no mesmo simulado. Abre na cena, carimbo "A TURMA TODA" aos 2 s, aos 4 s o ranking da sala do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 28/11)*
 36. ~~A1 · Minha mãe perguntando o que eu vou fazer em **dezembro** e eu mostrando a **agenda** do **Cadência Med**. Tela: rotina. Legenda: "Marca quem já tem plantão no Natal"~~ *(saiu em 29/11)*
-37. A2 · POV: domingo 23h, montando o cronograma de dezembro na mão de novo. Abre na cena, carimbo "DE NOVO" aos 2 s, aos 4 s o cronograma pronto do Cadência Med. Fecha repetindo a primeira frase (em 30/11 com "Manda BLACK no direct")
+~~37. A2 · POV: domingo 23h, montando o cronograma de dezembro na mão de novo. Abre na cena, carimbo "DE NOVO" aos 2 s, aos 4 s o cronograma pronto do Cadência Med. Fecha repetindo a primeira frase (em 30/11 com "Manda BLACK no direct")~~ *(saiu em 30/11)*
 38. A1 · Eu na **semana da prova** perguntando pro **mentor de IA** do Cadência Med o que priorizar. Tela: assistente. Legenda: "Marca quem tem prova em dezembro"
 39. A2 · (nicho) POV: acabou o 5º ano e o 6º começa com internato e ENAMED juntos. Abre na cena, carimbo "6º ANO" aos 2 s, aos 4 s o cronograma do Cadência Med com ciclo clínico e residência juntos. Fecha repetindo a primeira frase
 40. A1 · Eu no **primeiro dia de férias** jurando descansar e o **Cadência Med** com 3 revisões. Tela: revisoes. Legenda: "Marca quem já entrou de férias"
