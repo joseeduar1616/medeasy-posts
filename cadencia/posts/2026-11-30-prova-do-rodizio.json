@@ -1,0 +1,95 @@
+{
+  "id": "2026-11-30-prova-do-rodizio",
+  "legenda": "Segunda, 7h, e a prova do rodízio de Clínica é na sexta.\n\nQuatro dias, ambulatório de manhã e uma apostila inteira pra reler. O primeiro impulso é começar da página 1, e na quinta à noite metade ainda ficou de fora, sem nenhuma questão feita.\n\nO jeito é revisar só o que vai cair: as revisões da área que já estão marcadas, as questões do caderno de erros e um plano de 4 dias que caiba na rotina. No Cadência Med a escada de revisão mostra o que volta, o mentor de IA olha o seu painel e diz o que priorizar na semana, e a tela Hoje mostra quanto você estudou, as questões feitas e o seu ritmo.\n\nManda pra quem tem prova de rodízio essa semana 📌\n\nQue rodízio termina agora pra você? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed\n\nÚltimo dia da Black Friday: anual por R$ 300 (R$ 25 por mês). Manda BLACK no direct",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "FIM DO RODÍZIO",
+      "titulo": "SEGUNDA, 7H, E A PROVA DO RODÍZIO DE CLÍNICA {g}É NA SEXTA{/g}",
+      "texto": "4 dias pra revisar <b>só o que vai cair</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "SEGUNDA DE MANHÃ",
+      "titulo": "TUDO PARECE {g}QUE VAI CAIR{/g}",
+      "texto": "E a semana ainda tem <b>ambulatório todo dia</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "O que passa pela cabeça",
+        "itens": [
+          {"titulo": "A apostila inteira", "sub": "do primeiro ao último tema do rodízio", "selo": "1", "cor": "#F2557A"},
+          {"titulo": "As aulas que ficaram pra depois", "sub": "as que você pulou no meio do mês", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "As questões que errou", "sub": "e não lembra mais quais eram", "selo": "3", "cor": "#2DD4A0"},
+          {"titulo": "O ambulatório", "sub": "de manhã, todos os dias até sexta", "selo": "4", "cor": "#A86BFF"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O QUE ACONTECE",
+      "tag": "QUINTA À NOITE",
+      "titulo": "RELER TUDO {g}NÃO CABE EM 4 DIAS{/g}",
+      "texto": "Começa da página 1 e <b>chega na sexta sem fazer questão</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {"texto": "Reler os primeiros temas", "feito": true},
+          {"texto": "Grifar a apostila de novo", "feito": true},
+          {"texto": "Rever o que você mais erra", "feito": false},
+          {"texto": "Fazer questões", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "MENTOR DE IA",
+      "titulo": "MONTE OS 4 DIAS {g}COM O QUE VAI CAIR{/g}",
+      "texto": "O mentor de IA olha o seu painel e diz <b>o que priorizar na semana</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "top", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "DA ÁREA",
+      "titulo": "AS REVISÕES {g}JÁ ESTÃO MARCADAS{/g}",
+      "texto": "A escada mostra o que volta, e o <b>caderno de erros</b> traz as questões que você errou.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "center", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "TELA HOJE",
+      "tag": "DIA A DIA",
+      "titulo": "VEJA SE O DIA {g}RENDEU{/g}",
+      "texto": "Tempo estudado, questões feitas e <b>o seu ritmo</b> na mesma tela.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "BLACK FRIDAY",
+      "tag": "PROVA NA SEXTA",
+      "titulo": "4 DIAS {g}SÓ COM O QUE VAI CAIR{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Mentor de IA", "texto": "o que priorizar na semana"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Caderno de erros", "texto": "a questão errada volta pra revisão"},
+          {"titulo": "Ciclo clínico", "texto": "a área do rodízio no cronograma"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "BLACK FRIDAY · MANDA BLACK NO DIRECT"
+    }
+  ]
+}
