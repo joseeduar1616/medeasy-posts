@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-01-semana-da-prova",
+  "legenda": "Prova no domingo e ainda tem tema parado? Calma, dá pra usar bem esses 7 dias 📚\n\nNa última semana bate a vontade de abrir um tema novo do zero. Só que o que mais rende agora é firmar o que você já estudou: as revisões que vencem na semana, os erros que você já cometeu e as provas antigas da banca.\n\nA lista é curta: revisões que vencem, caderno de erros, provas antigas comentadas, flashcards do dia e hora certa pra dormir. No Cadência Med a tela Hoje mostra o tempo, as questões e o ritmo, as revisões aparecem com a data na escada e as matérias ficam filtradas por área, pra achar rápido o tema parado.\n\nSalva esse post pra semana da prova e manda pra quem faz prova em dezembro 📌\n\nQuantos dias faltam pra sua prova? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #provaderesidencia",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "SEMANA DA PROVA",
+      "titulo": "PROVA NO DOMINGO E {g}AINDA TEM TEMA PARADO{/g}",
+      "texto": "O que revisar <b>nos últimos 7 dias</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "ÚLTIMOS 7 DIAS",
+      "titulo": "O QUE REVISAR {g}NA SEMANA DA PROVA{/g}",
+      "texto": "Cinco coisas, <b>todo dia</b>, até a véspera.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Semana da prova",
+        "itens": [
+          {"titulo": "Revisões que vencem", "sub": "o que volta nesta semana vem primeiro", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Caderno de erros", "sub": "as questões que você já errou", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Provas antigas comentadas", "sub": "o jeito que a banca cobra", "selo": "3", "cor": "#46D9F5"},
+          {"titulo": "Flashcards do dia", "sub": "poucos minutos, sem pular", "selo": "4", "cor": "#A86BFF"},
+          {"titulo": "Hora de dormir", "sub": "a memória precisa do sono", "selo": "5", "cor": "#C9C3DE"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "TEMA NOVO",
+      "titulo": "ABRIR TEMA DO ZERO {g}NA ÚLTIMA SEMANA{/g}",
+      "texto": "Ocupa os dias e <b>deixa vencer a revisão</b> do que você já sabia.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {"texto": "Revisão de Cardio que venceu na terça", "feito": false},
+          {"texto": "Questões erradas de Pediatria", "feito": false},
+          {"texto": "Prova antiga da banca", "feito": false},
+          {"texto": "Tema novo inteiro de Nefro", "feito": true}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "HOJE",
+      "titulo": "COMECE O DIA {g}PELA TELA HOJE{/g}",
+      "texto": "Tempo estudado, questões, <b>ritmo e projeção</b> num lugar só.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "O QUE VENCE",
+      "titulo": "AS REVISÕES {g}JÁ TÊM DATA{/g}",
+      "texto": "A escada mostra o que volta: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MATÉRIAS",
+      "tag": "TEMA PARADO",
+      "titulo": "ACHE O TEMA {g}EM SEGUNDOS{/g}",
+      "texto": "Aulas e tópicos <b>filtrados por área</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "top", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA SEMANA DA PROVA",
+      "titulo": "SALVA E {g}REVISA COM CALMA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Caderno de erros", "texto": "as questões que você já errou"},
+          {"titulo": "Provas comentadas", "texto": "o jeito que a banca cobra"},
+          {"titulo": "Flashcards com IA", "texto": "a IA monta do seu PDF"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
