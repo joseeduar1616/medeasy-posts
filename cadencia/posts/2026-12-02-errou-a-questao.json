@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-02-errou-a-questao",
+  "legenda": "Errou a questão, viu a letra certa e continua sem entender? 🤔\n\nO gabarito diz a letra e só. Você confere, passa pra próxima e a mesma dúvida volta quando a banca muda o caso.\n\nO que resolve é entender por que a certa é certa e por que as outras caem. No Cadência Med as provas comentadas trazem o porquê de cada questão, a errada vai pro caderno de erros e volta na revisão, e as matérias ficam filtradas por área pra você voltar no tema.\n\nSalva esse post e manda pra quem corrige simulado só pela letra 📌\n\nQual área você mais erra nas questões? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #questoescomentadas",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "QUESTÕES",
+      "tag": "PROVAS COMENTADAS",
+      "titulo": "ERROU, VIU A LETRA CERTA E {g}CONTINUA SEM ENTENDER{/g}",
+      "texto": "Arrasta pra ver <b>o que fazer com a questão errada</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "O GABARITO",
+      "titulo": "O GABARITO {g}SÓ DIZ A LETRA{/g}",
+      "texto": "E o caminho de sempre é esse aqui.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Depois de errar",
+        "itens": [
+          {"titulo": "Confere a letra certa", "sub": "e acha que entendeu", "selo": "1", "cor": "#46D9F5"},
+          {"titulo": "Pula pra próxima", "sub": "sem saber por que errou", "selo": "2", "cor": "#A86BFF"},
+          {"titulo": "A dúvida volta", "sub": "quando a banca muda o caso", "selo": "3", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PORQUÊ",
+      "tag": "COMENTÁRIO",
+      "titulo": "A LETRA SOZINHA {g}NÃO ENSINA NADA{/g}",
+      "texto": "O comentário mostra <b>por que a certa é certa</b> e por que as outras caem.",
+      "ui": {
+        "tipo": "questao",
+        "enunciado": "Qual o tratamento da sífilis na gestante?",
+        "alternativas": [
+          "Doxiciclina oral",
+          "Penicilina benzatina IM",
+          "Azitromicina oral",
+          "Ceftriaxona IM"
+        ],
+        "certa": 1,
+        "comentario": "Penicilina benzatina é a que trata a mãe e o bebê. Doxiciclina não se usa na gestação."
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CADERNO DE ERROS",
+      "titulo": "LEIA O PORQUÊ E {g}GUARDE A ERRADA{/g}",
+      "texto": "A questão errada vai pro <b>caderno de erros</b> e volta na escada de revisão.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "MATÉRIAS",
+      "tag": "VOLTA NO TEMA",
+      "titulo": "ERROU OBSTETRÍCIA? {g}VOLTA NO TEMA{/g}",
+      "texto": "Aulas e tópicos <b>filtrados por área</b>, pra achar rápido.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "top", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "TODO DIA",
+      "tag": "TELA HOJE",
+      "titulo": "AS QUESTÕES {g}ENTRAM NA CONTA{/g}",
+      "texto": "Tempo estudado, <b>questões feitas</b> e ritmo num lugar só.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "A QUESTÃO ERRADA {g}VIRA REVISÃO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Provas comentadas", "texto": "o porquê de cada questão"},
+          {"titulo": "Caderno de erros", "texto": "o que você erra volta pra revisão"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Desempenho por área", "texto": "veja onde você mais erra"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
