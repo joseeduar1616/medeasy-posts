@@ -163,7 +163,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 36. ~~A1 · Minha mãe perguntando o que eu vou fazer em **dezembro** e eu mostrando a **agenda** do **Cadência Med**. Tela: rotina. Legenda: "Marca quem já tem plantão no Natal"~~ *(saiu em 29/11)*
 ~~37. A2 · POV: domingo 23h, montando o cronograma de dezembro na mão de novo. Abre na cena, carimbo "DE NOVO" aos 2 s, aos 4 s o cronograma pronto do Cadência Med. Fecha repetindo a primeira frase (em 30/11 com "Manda BLACK no direct")~~ *(saiu em 30/11)*
 ~~38. A1 · Eu na **semana da prova** perguntando pro **mentor de IA** do Cadência Med o que priorizar. Tela: assistente. Legenda: "Marca quem tem prova em dezembro"~~ *(saiu em 01/12)*
-39. A2 · (nicho) POV: acabou o 5º ano e o 6º começa com internato e ENAMED juntos. Abre na cena, carimbo "6º ANO" aos 2 s, aos 4 s o cronograma do Cadência Med com ciclo clínico e residência juntos. Fecha repetindo a primeira frase
+~~39. A2 · (nicho) POV: acabou o 5º ano e o 6º começa com internato e ENAMED juntos. Abre na cena, carimbo "6º ANO" aos 2 s, aos 4 s o cronograma do Cadência Med com ciclo clínico e residência juntos. Fecha repetindo a primeira frase~~ *(saiu em 02/12)*
 40. A1 · Eu no **primeiro dia de férias** jurando descansar e o **Cadência Med** com 3 revisões. Tela: revisoes. Legenda: "Marca quem já entrou de férias"
 41. A2 · POV: sexta 19h, saiu do plantão e a turma chamando pro bar. Abre na cena, carimbo "SEXTA 19H" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos antes de sair. Fecha repetindo a primeira frase
 42. A1 · (nicho) Minha avó no Natal perguntando do **ENAMED** e eu mostrando o **Cadência Med**. Tela: cronograma (ciclo clínico). Legenda: "Marca quem vai ouvir essa pergunta no Natal"
