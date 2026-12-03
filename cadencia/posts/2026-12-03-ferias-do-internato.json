@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-03-ferias-do-internato",
+  "legenda": "Férias do internato e Pediatria parada desde o 3º ano? Dá pra trazer de volta antes de janeiro sem perder o descanso 🏖️\n\nNas férias bate a vontade de deixar tudo pra depois ou de tentar estudar o ano inteiro de uma vez. O que funciona melhor é pegar as áreas que ficaram paradas e dar um pouco de atenção a elas todo dia, com folga marcada.\n\nA lista é curta: ver no desempenho as áreas mais fracas, pôr essas áreas no ciclo clínico, revisões curtas todo dia, flashcards das aulas paradas e folga marcada na agenda. No Cadência Med o cronograma junta ciclo clínico e residência, a escada de revisão mostra o que volta e a IA monta os flashcards do seu PDF.\n\nSalva esse post pras férias e manda pra quem está no internato com você 📌\n\nQuantas semanas de férias você tem? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #feriasdointernato",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "FÉRIAS DO INTERNATO",
+      "titulo": "FÉRIAS DO INTERNATO E {g}PEDIATRIA PARADA DESDE O 3º ANO{/g}",
+      "texto": "O que fazer com as áreas paradas <b>antes de janeiro</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "ANTES DE JANEIRO",
+      "titulo": "O QUE FAZER {g}NAS FÉRIAS{/g}",
+      "texto": "Cinco passos, <b>sem abrir mão da folga</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Férias do internato",
+        "itens": [
+          {"titulo": "Ver as áreas mais fracas", "sub": "o desempenho por área mostra onde está", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Pôr no ciclo clínico", "sub": "as áreas paradas entram no cronograma", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Revisões curtas todo dia", "sub": "pouco tempo, sem pular", "selo": "3", "cor": "#46D9F5"},
+          {"titulo": "Flashcards das aulas paradas", "sub": "a IA monta do seu PDF", "selo": "4", "cor": "#A86BFF"},
+          {"titulo": "Folga marcada na agenda", "sub": "descanso também entra no plano", "selo": "5", "cor": "#C9C3DE"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "TUDO PRA DEPOIS",
+      "titulo": "DEIXAR PRA {g}DEPOIS DAS FÉRIAS{/g}",
+      "texto": "Janeiro chega com rodízio novo e <b>a área parada continua parada</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {"texto": "Pediatria parada desde o 3º ano", "feito": false},
+          {"texto": "Revisões de GO vencidas", "feito": false},
+          {"texto": "Aulas de Preventiva sem flashcard", "feito": false},
+          {"texto": "Série nova inteira em uma semana", "feito": true}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CICLO CLÍNICO",
+      "titulo": "AS ÁREAS PARADAS {g}VOLTAM PRO CRONOGRAMA{/g}",
+      "texto": "Ciclo clínico, residência ou <b>os dois juntos</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "top", "nota": "Cronograma"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "TODO DIA",
+      "titulo": "REVISÕES CURTAS {g}COM DATA CERTA{/g}",
+      "texto": "A escada mostra o que volta: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "FLASHCARDS",
+      "tag": "AULAS PARADAS",
+      "titulo": "A IA MONTA {g}OS FLASHCARDS{/g}",
+      "texto": "Mande o PDF da aula e <b>escolha o estilo do cartão</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRAS FÉRIAS",
+      "titulo": "SALVA E {g}APROVEITA AS FÉRIAS{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Desempenho por área", "texto": "mostra onde você está mais fraco"},
+          {"titulo": "Ciclo clínico", "texto": "e residência no mesmo cronograma"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Agenda", "texto": "com Google Agenda e folga marcada"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
