@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-04-estudo-fim-de-semana",
+  "legenda": "Sexta, 19h, saiu do plantão e o estudo ficou todo pro fim de semana? 😮‍💨\n\nA semana não deu: plantão, estágio, cansaço. Aí tudo o que ficou pra trás cai no sábado e no domingo, junto com o sono atrasado e o almoço de família. Quando chega domingo à noite, a revisão ainda tá lá.\n\nCom pouco tempo, o que ajuda é estudar em blocos curtos e saber quanto rendeu. No Cadência Med o Foco conta cada sessão, no pomodoro ou no tempo corrido, e a tela Hoje mostra o tempo do dia e da semana. Na agenda você já marca o plantão da semana que vem e liga com o Google Agenda.\n\nManda pra aquele amigo que sai do plantão e vai direto pro livro 📌\n\nQuantas horas você consegue estudar no fim de semana? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #rotinadeestudos",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "SEXTA, 19H",
+      "tag": "QUEM NUNCA",
+      "titulo": "SAIU DO PLANTÃO E O ESTUDO {g}FICOU PRO FIM DE SEMANA{/g}",
+      "texto": "Arrasta pra ver <b>como fazer o sábado e o domingo renderem</b>.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "O QUE ACONTECE",
+      "titulo": "O FIM DE SEMANA {g}VIRA UMA LISTA IMPOSSÍVEL{/g}",
+      "texto": "Tudo o que não coube na semana cai em dois dias. <b>E ainda tem que descansar</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "O plano de sábado e domingo",
+        "itens": [
+          {"titulo": "Dormir o que não dormiu", "sub": "o plantão cobrou a conta", "selo": "SÁB", "cor": "#46D9F5"},
+          {"titulo": "Aulas atrasadas da semana", "sub": "as que ficaram pra depois", "selo": "ATRASO", "cor": "#F2557A"},
+          {"titulo": "Revisões que venceram", "sub": "acumularam de segunda a sexta", "selo": "VENCEU", "cor": "#F5A524"},
+          {"titulo": "Questões", "sub": "se sobrar tempo", "selo": "TALVEZ", "cor": "#A86BFF"},
+          {"titulo": "Almoço de família", "sub": "esse não dá pra faltar", "selo": "DOM", "cor": "#2DD4A0"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM PLANO",
+      "titulo": "O DOMINGO ACABA {g}ANTES DO ESTUDO{/g}",
+      "texto": "Quando o tempo é pouco, <b>cada hora perdida pesa mais</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Um fim de semana comum",
+        "itens": [
+          {"texto": "Sábado de manhã foi pra recuperar o sono", "feito": false},
+          {"texto": "A tarde foi abrindo e fechando a aula", "feito": false},
+          {"texto": "Domingo à noite a revisão ainda tava lá", "feito": false},
+          {"texto": "A segunda começa com mais atraso", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "FOCO",
+      "titulo": "BLOCOS CURTOS {g}QUE CABEM NO CANSAÇO{/g}",
+      "texto": "No Foco do Cadência Med você liga um <b>pomodoro de 25 minutos</b> ou o tempo corrido. Cada sessão fica registrada.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 540, "foco": "top", "nota": "Pomodoro ou tempo corrido"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "DOMINGO",
+      "tag": "TELA HOJE",
+      "titulo": "NO DOMINGO À NOITE, {g}VOCÊ VÊ O QUE RENDEU{/g}",
+      "texto": "A tela Hoje mostra o tempo estudado <b>no dia e na semana</b>, as questões e o ritmo.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tempo do dia e da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "A SEMANA",
+      "tag": "AGENDA",
+      "titulo": "A PRÓXIMA SEMANA {g}JÁ COM O PLANTÃO DENTRO{/g}",
+      "texto": "Na agenda você marca plantão, aula e estudo e <b>liga com o Google Agenda</b>. O estudo para de ir todo pro sábado.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "top", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "POUCO TEMPO, {g}MAS TEMPO CONTADO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Foco", "texto": "pomodoro ou tempo corrido, cada sessão registrada"},
+          {"titulo": "Tela Hoje", "texto": "tempo do dia e da semana, ritmo e projeção"},
+          {"titulo": "Agenda", "texto": "plantão, aula e estudo com o Google Agenda"},
+          {"titulo": "Mentor de IA", "texto": "pergunta o que priorizar no fim de semana"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
