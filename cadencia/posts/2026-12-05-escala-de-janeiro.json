@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-05-escala-de-janeiro",
+  "legenda": "Saiu a escala do internato de janeiro e caiu plantão em todo fim de semana? 😵\n\nO plano de estudo que você tinha contava com o sábado e o domingo livres. Agora ele não fecha mais: a aula do sábado vai pro nada, a revisão de domingo vence e janeiro começa com atraso.\n\nO jeito é refazer a semana com a escala dentro. No Cadência Med você põe os plantões na agenda (ou puxa do Google Agenda), diz quanto tempo tem e o app reparte o estudo. O mentor de IA olha o seu painel e diz o que priorizar, e o ciclo clínico segue as áreas do internato.\n\nSalva pra quando a escala sair e manda pro amigo que caiu no mesmo rodízio 📌\n\nQuantos plantões você pegou em janeiro? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "QUEM NUNCA",
+      "titulo": "SAIU A ESCALA DE JANEIRO E CAIU {g}PLANTÃO EM TODO FIM DE SEMANA{/g}",
+      "texto": "Arrasta pra ver <b>como refazer a semana</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 380, "foco": "bottom"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "A ESCALA NOVA",
+      "titulo": "O PLANO CONTAVA {g}COM O FIM DE SEMANA LIVRE{/g}",
+      "texto": "Era no sábado e no domingo que cabia o estudo. <b>Agora tem plantão nos dois</b>.",
+      "ui": {
+        "tipo": "semana",
+        "dias": [
+          {"d": "SEG", "blocos": [{"t": "Estágio", "cor": "#A86BFF"}]},
+          {"d": "TER", "blocos": [{"t": "Estágio", "cor": "#A86BFF"}]},
+          {"d": "QUA", "blocos": [{"t": "Estágio", "cor": "#A86BFF"}]},
+          {"d": "QUI", "blocos": [{"t": "Estágio", "cor": "#A86BFF"}]},
+          {"d": "SEX", "blocos": [{"t": "Estágio", "cor": "#A86BFF"}]},
+          {"d": "SÁB", "blocos": [{"t": "Plantão", "cor": "#F2557A"}]},
+          {"d": "DOM", "blocos": [{"t": "Plantão", "cor": "#F2557A"}]}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM REFAZER",
+      "titulo": "JANEIRO JÁ {g}COMEÇA ATRASADO{/g}",
+      "texto": "Seguir o plano antigo com a escala nova <b>só acumula</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Com o plano antigo",
+        "itens": [
+          {"texto": "A aula do sábado não acontece", "feito": false},
+          {"texto": "A revisão de domingo vence", "feito": false},
+          {"texto": "A segunda começa com a semana atrasada", "feito": false},
+          {"texto": "Você só percebe no fim do mês", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "AGENDA",
+      "titulo": "PRIMEIRO A ESCALA, {g}DEPOIS O ESTUDO{/g}",
+      "texto": "Põe os plantões na agenda do Cadência Med ou <b>puxa do Google Agenda</b>. Diz quanto tempo tem e o app reparte o estudo na semana.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 540, "foco": "top", "nota": "Montar a semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "MENTOR DE IA",
+      "tag": "O QUE PRIORIZAR",
+      "titulo": "PERGUNTA {g}O QUE CABE NA SEMANA{/g}",
+      "texto": "O mentor de IA olha o seu painel, as revisões atrasadas e a rotina, e <b>diz o que vem primeiro</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "center", "nota": "Responde com base no seu painel"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "CICLO CLÍNICO",
+      "tag": "CRONOGRAMA",
+      "titulo": "O ESTUDO {g}SEGUE O RODÍZIO{/g}",
+      "texto": "Escolhe o ciclo clínico, a residência ou <b>os dois juntos</b>. O cronograma acompanha o internato.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "top", "nota": "Qual cronograma você segue"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "A ESCALA MUDOU, {g}O PLANO MUDA JUNTO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Agenda", "texto": "plantão, estágio e estudo com o Google Agenda"},
+          {"titulo": "Mentor de IA", "texto": "diz o que priorizar na semana"},
+          {"titulo": "Ciclo clínico", "texto": "cronograma que segue o internato"},
+          {"titulo": "Revisões", "texto": "escada de 1 semana a 6 meses"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
