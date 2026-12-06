@@ -50,7 +50,7 @@ Formato: capa com dor + print, problema, consequência, virada, duas telas da so
 40. ~~(nicho, pra salvar) Férias do internato e as áreas paradas antes de janeiro (ver no desempenho as mais fracas, pôr no ciclo clínico, revisões curtas todo dia, flashcards das aulas paradas, folga marcada na agenda). Capa: "Férias do internato e Pediatria parada desde o 3º ano". Lista inteira no slide 2. Prints: cronograma, revisoes, cartoes_ia~~ *(saiu em 03/12)*
 41. ~~Sexta, saiu do plantão e o fim de semana é o único tempo pra estudar: o Foco com pomodoro e as sessões registradas. Capa: "Sexta, 19h, saiu do plantão e o estudo ficou pro fim de semana". Prints: foco, hoje, rotina~~ *(saiu em 04/12)*
 42. ~~(nicho) Saiu a escala do internato de janeiro e a semana precisa mudar: escala na agenda, Google Agenda e o mentor de IA refazendo a semana. Capa: "Saiu a escala de janeiro e caiu plantão em todo fim de semana". Prints: rotina, assistente, cronograma~~ *(saiu em 05/12)*
-43. (pra salvar) Domingo à noite, os 5 números pra olhar antes de montar a semana (horas líquidas, revisões vencidas, questões feitas, dias seguidos, área com mais erro no desempenho). Capa: "Domingo, 21h, e a semana que vem ainda em branco". Lista inteira no slide 2, bloco `barras` pro desempenho por área. Prints: hoje, revisoes, assistente
+43. ~~(pra salvar) Domingo à noite, os 5 números pra olhar antes de montar a semana (horas líquidas, revisões vencidas, questões feitas, dias seguidos, área com mais erro no desempenho). Capa: "Domingo, 21h, e a semana que vem ainda em branco". Lista inteira no slide 2, bloco `barras` pro desempenho por área. Prints: hoje, revisoes, assistente~~ *(saiu em 06/12)*
 
 ## Reels (14:55)
 
