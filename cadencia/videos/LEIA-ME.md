@@ -32,6 +32,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v22.js` | Meme animado de nicho: POV sábado 8h e a turma do internato toda no mesmo simulado, carimbo A TURMA TODA e o ranking da sala | 11,5 s |
 | `v23.js` | Meme animado: POV domingo 23h montando o cronograma de dezembro na mão, carimbo DE NOVO e a tela real do cronograma pronto | 11,5 s |
 | `v25.js` | Meme animado: POV sexta 19h, saiu do plantão e a turma chamando pro bar, carimbo SEXTA 19H e a tela real do Foco | 11,5 s |
+| `v26.js` | Meme animado: POV domingo 21h e você descobre quanto estudou de verdade na semana, carimbo DE VERDADE e a tela real Hoje | 11,5 s |
 
 ## Como gerar
 
