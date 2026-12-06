@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-06-cinco-numeros-domingo",
+  "legenda": "Domingo, 21h, e a semana que vem ainda em branco? Antes de montar, olha 5 números 📊\n\nQuando a semana sai no chute, ela vira cópia da passada: a mesma área fica de lado, as revisões vencidas se acumulam e a conta das horas nunca fecha.\n\nOs 5 números são: horas líquidas da semana, revisões vencidas, questões feitas, dias seguidos e a área com mais erro no desempenho. No Cadência Med a tela Hoje mostra o tempo da semana, as questões, os dias seguidos e o ritmo, a escada de revisão mostra o que vence, e o mentor de IA olha o painel e te ajuda a montar a semana.\n\nSalva esse post pro próximo domingo e manda pra quem monta a semana no improviso 📌\n\nQuantas horas você estudou nesta semana? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #rotinadeestudos",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "DOMINGO À NOITE",
+      "titulo": "DOMINGO, 21H, E {g}A SEMANA QUE VEM EM BRANCO{/g}",
+      "texto": "Os 5 números pra olhar <b>antes de montar a semana</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "OS 5 NÚMEROS",
+      "titulo": "O QUE OLHAR {g}ANTES DE PLANEJAR{/g}",
+      "texto": "Cinco minutos de domingo <b>poupam a semana inteira</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Domingo à noite",
+        "itens": [
+          {"titulo": "Horas líquidas da semana", "sub": "o que foi estudo de verdade", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Revisões vencidas", "sub": "o que precisa voltar primeiro", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Questões feitas", "sub": "se a prática acompanhou a teoria", "selo": "3", "cor": "#46D9F5"},
+          {"titulo": "Dias seguidos", "sub": "quantos dias a rotina aguentou", "selo": "4", "cor": "#A86BFF"},
+          {"titulo": "Área com mais erro", "sub": "a que pede mais espaço na semana", "selo": "5", "cor": "#F5A524"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "SEMANA NO CHUTE",
+      "titulo": "SEM OLHAR, {g}A SEMANA REPETE A PASSADA{/g}",
+      "texto": "A área que você mais erra <b>segue de lado</b> e ninguém percebe.",
+      "ui": {
+        "tipo": "barras",
+        "titulo": "Exemplo: acertos por área",
+        "itens": [
+          {"nome": "Clínica", "valor": 0.78, "rotulo": "78%"},
+          {"nome": "Cirurgia", "valor": 0.7, "rotulo": "70%"},
+          {"nome": "GO", "valor": 0.64, "rotulo": "64%"},
+          {"nome": "Preventiva", "valor": 0.55, "rotulo": "55%"},
+          {"nome": "Pediatria", "valor": 0.42, "rotulo": "42%"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "TELA HOJE",
+      "titulo": "OS NÚMEROS {g}JÁ ESTÃO NA TELA{/g}",
+      "texto": "Tempo da semana, questões, dias seguidos, <b>ritmo e projeção</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "O QUE VENCE",
+      "titulo": "AS REVISÕES {g}JÁ TÊM DATA{/g}",
+      "texto": "A escada mostra o que volta: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MENTOR DE IA",
+      "tag": "A SEMANA",
+      "titulo": "O MENTOR DE IA {g}OLHA O PAINEL COM VOCÊ{/g}",
+      "texto": "Você pergunta o que priorizar e ele responde <b>com base nos seus números</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "top", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRO PRÓXIMO DOMINGO",
+      "titulo": "SALVA E {g}MONTA A SEMANA COM CALMA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Tela Hoje", "texto": "tempo, questões, dias seguidos e ritmo"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Desempenho por área", "texto": "onde você mais erra"},
+          {"titulo": "Mentor de IA", "texto": "monta a semana com você, até por voz"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
