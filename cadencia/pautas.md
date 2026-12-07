@@ -175,7 +175,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 41. ~~A2 · POV: sexta 19h, saiu do plantão e a turma chamando pro bar. Abre na cena, carimbo "SEXTA 19H" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos antes de sair. Fecha repetindo a primeira frase~~ *(saiu em 04/12)*
 42. ~~A1 · (nicho) Minha avó no Natal perguntando do **ENAMED** e eu mostrando o **Cadência Med**. Tela: cronograma (ciclo clínico). Legenda: "Marca quem vai ouvir essa pergunta no Natal"~~ *(saiu em 05/12)*
 ~~43. A2 · POV: domingo 21h e você descobre quanto estudou de verdade na semana. Abre na cena, carimbo "DE VERDADE" aos 2 s, aos 4 s a tela Hoje do Cadência Med com o tempo da semana. Fecha repetindo a primeira frase~~ *(saiu em 06/12)*
-44. A1 · (nicho) O **preceptor** perguntando o tema de ontem e eu tendo revisado nos **flashcards** do Cadência Med no ônibus. Tela: cartoes_ia. Legenda: "Marca quem tem preceptor que pergunta tudo"
+~~44. A1 · (nicho) O **preceptor** perguntando o tema de ontem e eu tendo revisado nos **flashcards** do Cadência Med no ônibus. Tela: cartoes_ia. Legenda: "Marca quem tem preceptor que pergunta tudo"~~ *(saiu em 07/12)*
 45. A2 · POV: a ceia é dia 24 e a revisão de Cardio vence no dia 24. Abre na cena, carimbo "DIA 24" aos 2 s, aos 4 s a escada de revisão do Cadência Med. Fecha repetindo a primeira frase
 46. A1 · Eu mandando o **PDF do cursinho** pro Cadência Med e o **cronograma de 2027** saindo pronto. Tela: cronograma. Legenda: "Marca quem começa o cursinho em janeiro"
 47. A2 · (nicho) POV: última aula do 4º ano e o internato começa em janeiro. Abre na cena, carimbo "JANEIRO" aos 2 s, aos 4 s a agenda do Cadência Med com estágio e plantão. Fecha repetindo a primeira frase
