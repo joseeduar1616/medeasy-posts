@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-07-ultima-semana-rodizio",
+  "legenda": "Segunda, 7h, última semana de rodízio antes do recesso. E o que você estudou nele? 🩺\n\nA semana fecha o estágio, a prova do rodízio passa e o recesso chega. Em janeiro começa outra área, e o que você viu nesse rodízio fica parado até alguém lembrar dele.\n\nNo Cadência Med você manda o conteúdo do próximo estágio e ele entra no ciclo clínico, no lugar das aulas daquela área. As aulas do rodízio que termina seguem na escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses), e na tela de matérias você vê o que falta em cada uma das 5 áreas.\n\nManda pra quem tá fechando o rodízio essa semana 📌\n\nQual o seu próximo rodízio? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "FIM DE RODÍZIO",
+      "titulo": "SEGUNDA, 7H, {g}ÚLTIMA SEMANA DE RODÍZIO{/g} ANTES DO RECESSO",
+      "texto": "E o que você estudou nele? <b>Arrasta pra ver</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "A ÚLTIMA SEMANA",
+      "titulo": "O RODÍZIO ACABA E {g}O ESTUDO VAI JUNTO{/g}",
+      "texto": "Prova do rodízio, recesso e área nova em janeiro. <b>O que você viu fica pra trás</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Dezembro e janeiro",
+        "itens": [
+          {"titulo": "Esta semana", "sub": "fecha o rodízio e faz a prova", "selo": "agora", "cor": "#F2557A"},
+          {"titulo": "Recesso", "sub": "sem aula e sem estágio", "selo": "pausa", "cor": "#F5A524"},
+          {"titulo": "Janeiro", "sub": "começa outra área", "selo": "novo", "cor": "#46D9F5"},
+          {"titulo": "O rodízio de agora", "sub": "sem revisão marcada", "selo": "parado", "cor": "#A86BFF"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "EM FEVEREIRO",
+      "titulo": "O QUE VOCÊ ESTUDOU {g}JÁ ESFRIOU{/g}",
+      "texto": "No ENAMED são <b>20 questões de cada área</b>. A do rodízio que acabou vale o mesmo que a próxima.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Sem plano pra virada",
+        "itens": [
+          {"texto": "Prova do rodízio feita", "feito": true},
+          {"texto": "Revisar o que caiu na prova", "feito": false},
+          {"texto": "Saber o que vem no próximo rodízio", "feito": false},
+          {"texto": "Voltar nas outras áreas", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CICLO CLÍNICO",
+      "titulo": "O PRÓXIMO RODÍZIO {g}JÁ ENTRA AGORA{/g}",
+      "texto": "Manda o conteúdo do próximo estágio e ele entra <b>no lugar das aulas daquela área</b>. Dá pra seguir junto com a residência.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 540, "foco": "top", "nota": "Ciclo clínico, residência ou os dois"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÕES",
+      "tag": "O QUE TERMINA",
+      "titulo": "O RODÍZIO QUE ACABA {g}SEGUE NA ESCADA{/g}",
+      "texto": "As aulas marcadas voltam em <b>1 semana, 1 mês, 2, 4 e 6 meses</b>. Mesmo no recesso.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "POR ÁREA",
+      "tag": "MATÉRIAS",
+      "titulo": "VEJA O QUE FALTA {g}EM CADA ÁREA{/g}",
+      "texto": "Clínica, Cirurgia, GO, Pediatria e Preventiva separadas. <b>A que ficou pra trás aparece</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "top", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "O RODÍZIO ACABA, {g}A REVISÃO CONTINUA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Ciclo clínico", "texto": "o conteúdo do estágio vira cronograma"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Matérias por área", "texto": "o que falta em cada uma"},
+          {"titulo": "Mentor de IA", "texto": "diz o que priorizar na semana"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
