@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-08-cinco-regras-flashcard",
+  "legenda": "23h, revisando flashcard que você nem lembra de ter feito? Antes de pedir pra IA montar o próximo, guarda essas 5 regras 🧠\n\nCartão com pergunta gigante vira leitura, cartão de aula que você nem viu vira texto solto, e a revisão no dia errado faz tudo parecer novo de novo.\n\nAs 5 regras: uma pergunta por cartão, resposta curta, só do PDF da aula que você acabou de ver, escolher o estilo do cartão antes de gerar e revisar no dia que a escada marca. No Cadência Med você joga o PDF e a IA separa o conteúdo em perguntas e respostas, e cada cartão volta na escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses).\n\nSalva esse post pro próximo PDF e manda pra quem tem mil flashcards parados 📌\n\nQuantos flashcards você faz por dia? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #flashcards",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "FLASHCARDS",
+      "titulo": "23H, REVISANDO FLASHCARD QUE {g}VOCÊ NEM LEMBRA DE TER FEITO{/g}",
+      "texto": "5 regras <b>antes de pedir pra IA montar do PDF</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "AS 5 REGRAS",
+      "titulo": "CARTÃO BOM {g}CABE NUMA OLHADA{/g}",
+      "texto": "Vale pro cartão feito na mão <b>e pro que a IA monta</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Antes de gerar",
+        "itens": [
+          {"titulo": "Uma pergunta por cartão", "sub": "um detalhe de cada vez", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Resposta curta", "sub": "dá pra falar em voz alta", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Só do PDF da aula que acabou de ver", "sub": "o cartão lembra a aula", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Estilo do cartão antes de gerar", "sub": "letra e tamanho do seu jeito", "selo": "4", "cor": "#F5A524"},
+          {"titulo": "Revisar no dia que a escada marca", "sub": "antes de esquecer", "selo": "5", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "CARTÃO GIGANTE",
+      "titulo": "PERGUNTA GRANDE {g}VIRA LEITURA{/g}",
+      "texto": "Você lê, acha que sabe e passa pro próximo. <b>Nada fica.</b>",
+      "ui": {
+        "tipo": "cartao",
+        "frente": "Fale tudo sobre insuficiência cardíaca",
+        "verso": "Causas, classificação, quadro, exames, tratamento..."
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "FLASHCARDS COM IA",
+      "titulo": "JOGA O PDF DA AULA E {g}A IA MONTA OS CARTÕES{/g}",
+      "texto": "Ela separa o conteúdo em <b>perguntas e respostas</b>, e você escolhe o estilo do cartão.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÃO",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "A AULA VOLTA {g}NO DIA CERTO{/g}",
+      "texto": "<b>1 semana, 1 mês, 2, 4 e 6 meses</b>. Você revisa antes de esquecer.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "TODO DIA",
+      "tag": "TELA HOJE",
+      "titulo": "ABRIU O APP, {g}O DIA JÁ ESTÁ NA TELA{/g}",
+      "texto": "Tempo estudado, questões, ritmo e <b>quantos cartões e revisões esperam</b> no menu.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRO PRÓXIMO PDF",
+      "titulo": "SALVA AS 5 REGRAS {g}PRO PRÓXIMO PDF{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Tela Hoje", "texto": "tempo, questões e ritmo do dia"},
+          {"titulo": "Caderno de erros", "texto": "o que você erra volta pra revisão"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
