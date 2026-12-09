@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-09-cursinho-pdf-enorme",
+  "legenda": "Matrícula feita pro cursinho de janeiro e o cronograma chegou num PDF enorme? 📄\n\nNa primeira semana dá pra seguir. Depois vem o plantão, uma aula atrasa, a revisão fica pra depois e o PDF vira aquele arquivo que você abre só pra ver o quanto ficou pra trás.\n\nNo Cadência Med você manda o cronograma do seu cursinho e a IA lê e monta o painel: as aulas viram matérias e temas por área, você põe as datas do curso e da prova, e a tela Hoje mostra o que é pra fazer no dia, com as revisões que venceram.\n\nManda pra quem começa o cursinho em janeiro 📌\n\nSeu cursinho começa em que mês? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #cronogramadeestudos",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "CURSINHO 2027",
+      "tag": "CRONOGRAMA",
+      "titulo": "MATRÍCULA FEITA E O CRONOGRAMA {g}CHEGOU NUM PDF ENORME{/g}",
+      "texto": "Antes de janeiro, <b>deixa ele virar painel</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "DENTRO DO PDF",
+      "titulo": "TUDO ESCRITO, {g}NADA ANDANDO SOZINHO{/g}",
+      "texto": "O PDF lista o ano inteiro, mas <b>não sabe em que semana você tá</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Cronograma do cursinho.pdf",
+        "itens": [
+          {"titulo": "Aulas das 5 áreas", "sub": "semana por semana", "selo": "no PDF", "cor": "#A86BFF"},
+          {"titulo": "Datas do curso", "sub": "começo e fim do período", "selo": "no PDF", "cor": "#46D9F5"},
+          {"titulo": "O que você já estudou", "sub": "você marca onde?", "selo": "falta", "cor": "#F2557A", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"},
+          {"titulo": "Revisão de cada aula", "sub": "ninguém lembra", "selo": "falta", "cor": "#F5A524", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "FEVEREIRO",
+      "titulo": "UM PLANTÃO NO MEIO {g}E O PDF FICA PRA TRÁS{/g}",
+      "texto": "Uma aula atrasa, a revisão fica pra depois e o arquivo vira <b>só lembrete de atraso</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "O plano de janeiro",
+        "itens": [
+          {"texto": "Imprimir o cronograma", "feito": true},
+          {"texto": "Seguir a primeira semana", "feito": true},
+          {"texto": "Recuperar a aula do plantão", "feito": false},
+          {"texto": "Revisar o que já passou", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "MANDA O SEU",
+      "titulo": "MANDA O CRONOGRAMA {g}E A IA LÊ{/g}",
+      "texto": "Você põe as <b>datas do curso e da prova</b>, e o app sabe quanto tempo falta.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "bottom", "nota": "Datas do curso e da prova"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PAINEL",
+      "tag": "MATÉRIAS E TEMAS",
+      "titulo": "O PDF VIRA {g}AULAS POR ÁREA{/g}",
+      "texto": "Clínica, Cirurgia, GO, Pediatria e Preventiva, <b>com o que já foi feito</b> em cada uma.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "top", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "TODO DIA",
+      "tag": "TELA HOJE",
+      "titulo": "ABRIU O APP, {g}TÁ LÁ O DO DIA{/g}",
+      "texto": "A aula de hoje e <b>as revisões que venceram</b>, sem abrir PDF nenhum.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "MANDA PRA TURMA",
+      "titulo": "COMEÇA JANEIRO {g}COM O CRONOGRAMA ANDANDO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Cronograma do cursinho", "texto": "a IA lê e monta o painel"},
+          {"titulo": "Datas do curso e da prova", "texto": "o app sabe quanto falta"},
+          {"titulo": "Matérias e temas", "texto": "as aulas separadas por área"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
