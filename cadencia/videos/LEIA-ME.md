@@ -34,6 +34,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v25.js` | Meme animado: POV sexta 19h, saiu do plantão e a turma chamando pro bar, carimbo SEXTA 19H e a tela real do Foco | 11,5 s |
 | `v26.js` | Meme animado: POV domingo 21h e você descobre quanto estudou de verdade na semana, carimbo DE VERDADE e a tela real Hoje | 11,5 s |
 | `v27.js` | Meme animado: POV a ceia é dia 24 e a revisão de Cardio vence dia 24, carimbo DIA 24 e a tela real da escada de revisão | 11,5 s |
+| `v28.js` | Meme animado de nicho: POV última aula do 4º ano e o internato começa em janeiro, carimbo JANEIRO e a tela real da agenda | 11,5 s |
 
 ## Como gerar
 
