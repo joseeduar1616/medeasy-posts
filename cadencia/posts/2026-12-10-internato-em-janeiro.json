@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-10-internato-em-janeiro",
+  "legenda": "Internato começa em janeiro e dezembro ainda tá livre? Dá pra deixar 5 coisas prontas agora 🗓️\n\nQuando o rodízio começa, o tempo some: a escala chega em cima da hora, as áreas mais fracas ficam paradas e a revisão vai pro fim de semana que não existe.\n\nAs 5 coisas: escolher o cronograma do ciclo clínico, pôr a escala na agenda quando sair (dá pra puxar do Google Agenda), montar flashcards das áreas mais fracas no desempenho, fazer uma revisão curta todo dia e chamar a turma pra uma sala. No Cadência Med tudo isso fica num lugar só, e cada aula entra na escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses).\n\nSalva esse post e manda pra quem começa o internato com você 📌\n\nQual rodízio você pega primeiro em janeiro? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "INTERNATO",
+      "titulo": "INTERNATO COMEÇA EM JANEIRO E {g}DEZEMBRO AINDA TÁ LIVRE{/g}",
+      "texto": "5 coisas pra <b>deixar prontas antes do rodízio</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 400, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "AS 5 COISAS",
+      "titulo": "O QUE DÁ PRA {g}DEIXAR PRONTO AGORA{/g}",
+      "texto": "Leva uma tarde de dezembro <b>e segura o primeiro mês</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Antes de janeiro",
+        "itens": [
+          {"titulo": "Escolher o cronograma do ciclo clínico", "sub": "ou os dois juntos com a residência", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Pôr a escala na agenda", "sub": "quando sair, puxa do Google Agenda", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Flashcards das áreas mais fracas", "sub": "olhando o desempenho por área", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Revisão curta todo dia", "sub": "a escada marca o que vence", "selo": "4", "cor": "#F5A524"},
+          {"titulo": "Chamar a turma pra sala", "sub": "ranking por horas líquidas", "selo": "5", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM PREPARAR",
+      "titulo": "O RODÍZIO COMEÇA E {g}O TEMPO SOME{/g}",
+      "texto": "Deixar tudo pra janeiro <b>vira deixar pra depois do internato</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Janeiro sem nada pronto",
+        "itens": [
+          {"texto": "A escala chega e desmonta a semana", "feito": false},
+          {"texto": "A área mais fraca segue parada", "feito": false},
+          {"texto": "A revisão fica pro fim de semana", "feito": false},
+          {"texto": "Cada um estuda sozinho no seu canto", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CICLO CLÍNICO",
+      "titulo": "O ESTUDO {g}SEGUE O INTERNATO{/g}",
+      "texto": "Escolhe o ciclo clínico, a residência ou <b>os dois juntos</b>. O cronograma já vem pronto.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 540, "foco": "top", "nota": "Qual cronograma você segue"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "AGENDA",
+      "tag": "A ESCALA",
+      "titulo": "SAIU A ESCALA, {g}A SEMANA SE AJEITA{/g}",
+      "texto": "Põe estágio e plantão na agenda ou <b>puxa do Google Agenda</b>. O estudo entra no tempo que sobra.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "bottom", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "FLASHCARDS",
+      "tag": "ÁREAS FRACAS",
+      "titulo": "JOGA O PDF E {g}A IA MONTA OS CARTÕES{/g}",
+      "texto": "Começa pelas áreas mais fracas no desempenho. Cada cartão <b>volta no dia certo da revisão</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRO INTERNATO",
+      "titulo": "DEZEMBRO PRONTO, {g}JANEIRO MAIS LEVE{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Ciclo clínico", "texto": "cronograma que segue o internato"},
+          {"titulo": "Agenda", "texto": "estágio e plantão, com Google Agenda"},
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Salas com amigos", "texto": "ranking por horas líquidas"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
