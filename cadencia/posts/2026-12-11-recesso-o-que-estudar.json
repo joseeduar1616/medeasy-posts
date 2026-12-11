@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-11-recesso-o-que-estudar",
+  "legenda": "Sexta, 18h, começou o recesso e ninguém sabe o que estudar? 🎄\n\nSem aula e sem estágio, o dia fica todo livre. E dia todo livre costuma virar o dia todo pensando no que fazer, abrindo cinco PDFs e fechando os cinco.\n\nNo Cadência Med você pergunta pro mentor de IA, por escrito ou por voz. Ele olha o seu painel, as revisões que venceram e o seu desempenho por área, e diz o que vale a pena nessas semanas. A escada de revisão mostra o que tá vencido e o Foco segura um pomodoro de 25 minutos por vez, com o resto do dia livre de verdade.\n\nManda pra quem entrou de recesso hoje 📌\n\nVocê estuda no recesso ou desliga tudo? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #recesso",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "RECESSO",
+      "tag": "MENTOR DE IA",
+      "titulo": "SEXTA, 18H, COMEÇOU O RECESSO {g}E NINGUÉM SABE O QUE ESTUDAR{/g}",
+      "texto": "Pergunta pra quem <b>já olhou o seu painel</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 380, "foco": "center"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "DIA TODO LIVRE",
+      "titulo": "SEM AULA, SEM ESTÁGIO {g}E SEM SABER POR ONDE COMEÇAR{/g}",
+      "texto": "Tudo parece importante e <b>nada parece o primeiro</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "As ideias do recesso",
+        "itens": [
+          {"titulo": "Recuperar as aulas atrasadas", "sub": "quais primeiro?", "selo": "dúvida", "cor": "#A86BFF"},
+          {"titulo": "Fazer as revisões vencidas", "sub": "quantas são mesmo?", "selo": "dúvida", "cor": "#46D9F5"},
+          {"titulo": "Começar a área mais fraca", "sub": "qual é ela?", "selo": "dúvida", "cor": "#F5A524"},
+          {"titulo": "Descansar", "sub": "sem culpa?", "selo": "dúvida", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "DUAS SEMANAS DEPOIS",
+      "titulo": "O RECESSO PASSA {g}E O PLANO FICOU NA LISTA{/g}",
+      "texto": "Sem escolher o primeiro passo, o dia livre vira <b>abrir PDF e fechar PDF</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "O plano do recesso",
+        "itens": [
+          {"texto": "Fazer a lista do que estudar", "feito": true},
+          {"texto": "Escolher por onde começar", "feito": false},
+          {"texto": "Pôr as revisões em dia", "feito": false},
+          {"texto": "Descansar sem culpa", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "PERGUNTA PRO MENTOR",
+      "titulo": "O MENTOR DE IA {g}OLHA O SEU PAINEL{/g}",
+      "texto": "Ele vê as revisões atrasadas, o acerto por área e o ritmo, e <b>responde o que priorizar</b>. Dá pra perguntar por voz.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "PRIMEIRO PASSO",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "O QUE VENCEU {g}APARECE MARCADO{/g}",
+      "texto": "1 semana, 1 mês, 2, 4 e 6 meses. O recesso é <b>um bom momento pra zerar o atraso</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E O RESTO DO DIA",
+      "tag": "FOCO",
+      "titulo": "25 MINUTOS DE FOCO {g}E O RESTO DO DIA LIVRE{/g}",
+      "texto": "Pomodoro ou tempo corrido, com as <b>sessões registradas</b> no seu dia.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 520, "foco": "top", "nota": "Foco"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "MANDA PRA TURMA",
+      "titulo": "RECESSO COM {g}UM PLANO SÓ SEU{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Mentor de IA", "texto": "o que priorizar, até por voz"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Foco", "texto": "pomodoro com as sessões registradas"},
+          {"titulo": "Agenda", "texto": "folgas e estudo com o Google Agenda"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
