@@ -180,5 +180,5 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 46. ~~A1 · Eu mandando o **PDF do cursinho** pro Cadência Med e o **cronograma de 2027** saindo pronto. Tela: cronograma. Legenda: "Marca quem começa o cursinho em janeiro"~~ *(saiu em 09/12)*
 ~~47. A2 · (nicho) POV: última aula do 4º ano e o internato começa em janeiro. Abre na cena, carimbo "JANEIRO" aos 2 s, aos 4 s a agenda do Cadência Med com estágio e plantão. Fecha repetindo a primeira frase~~ *(saiu em 10/12)*
 48. ~~A1 · Eu no **primeiro dia de recesso**: um pomodoro de 25 minutos no **Foco** do Cadência Med e o resto do dia livre. Tela: foco. Legenda: "Marca quem jura que vai estudar no recesso"~~ *(saiu em 11/12)*
-49. A2 · (nicho) POV: plantão de sábado no internato e a revisão de hoje são só os flashcards. Abre na cena, carimbo "SÓ ISSO" aos 2 s, aos 4 s os flashcards do Cadência Med. Fecha repetindo a primeira frase
+~~49. A2 · (nicho) POV: plantão de sábado no internato e a revisão de hoje são só os flashcards. Abre na cena, carimbo "SÓ ISSO" aos 2 s, aos 4 s os flashcards do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 12/12)*
 50. A1 · Eu escrevendo as **metas de 2027** e o Cadência Med já com a **data da prova** no cronograma. Tela: cronograma. Legenda: "Marca quem já tem meta pra 2027"
