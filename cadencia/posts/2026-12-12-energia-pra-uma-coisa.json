@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-12-energia-pra-uma-coisa",
+  "legenda": "19h, saiu do hospital e só tem energia pra uma coisa? 🩺\n\nDepois de um dia de internato, abrir o app e ver revisão, flashcard, questão e aula atrasada ao mesmo tempo dá vontade de fechar tudo. E sem escolher, a noite passa e nada sai.\n\nNo Cadência Med você pergunta pro mentor de IA, por escrito ou por voz, o que fazer primeiro. Ele olha o seu painel, as revisões vencidas e o seu acerto por área, e aponta uma coisa só. Se for flashcard, a IA já montou os cartões do PDF da aula. Se for revisão, a tela Hoje mostra o que venceu.\n\nManda pra quem tá saindo do plantão agora 📌\n\nHospital ou ambulatório hoje? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #plantao",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "DEPOIS DO PLANTÃO",
+      "titulo": "19H, SAIU DO HOSPITAL {g}E SÓ TEM ENERGIA PRA UMA COISA{/g}",
+      "texto": "Então que seja <b>a coisa certa</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "TUDO AO MESMO TEMPO",
+      "titulo": "ABRIU O CELULAR {g}E TUDO PEDE ATENÇÃO{/g}",
+      "texto": "Cada coisa parece urgente e <b>nenhuma parece a primeira</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "O que tá esperando você",
+        "itens": [
+          {"titulo": "Revisões vencidas", "sub": "da semana passada", "selo": "pendente", "cor": "#A86BFF"},
+          {"titulo": "Flashcards do dia", "sub": "da aula de ontem", "selo": "pendente", "cor": "#46D9F5"},
+          {"titulo": "Questões do caderno de erros", "sub": "as que você errou", "selo": "pendente", "cor": "#F5A524"},
+          {"titulo": "Aula atrasada", "sub": "do cronograma", "selo": "pendente", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "A NOITE PASSA",
+      "titulo": "SEM ESCOLHER, {g}NADA SAI{/g}",
+      "texto": "Você gasta a pouca energia <b>decidindo por onde começar</b> e vai dormir com tudo parado.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "A noite depois do plantão",
+        "itens": [
+          {"texto": "Abrir o app", "feito": true},
+          {"texto": "Escolher o que fazer", "feito": false},
+          {"texto": "Estudar 30 minutos", "feito": false},
+          {"texto": "Dormir cedo", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "PERGUNTA PRO MENTOR",
+      "titulo": "O MENTOR DE IA {g}ESCOLHE PELO SEU PAINEL{/g}",
+      "texto": "Ele vê as revisões vencidas, o acerto por área e o ritmo, e <b>diz o que vem primeiro</b>. Dá pra perguntar por voz, ainda no caminho.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "SE FOR FLASHCARD",
+      "tag": "FLASHCARDS COM IA",
+      "titulo": "OS CARTÕES {g}JÁ ESTÃO PRONTOS{/g}",
+      "texto": "A IA monta os flashcards a partir do PDF da aula. Você só <b>responde e vai dormir</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "SE FOR REVISÃO",
+      "tag": "TELA HOJE",
+      "titulo": "TUDO {g}NUMA TELA SÓ{/g}",
+      "texto": "Tempo estudado, questões, ritmo e a agenda com o plantão. <b>Feito o primeiro passo, já valeu o dia</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "bottom", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "MANDA PRA TURMA",
+      "titulo": "POUCA ENERGIA, {g}UMA ESCOLHA CERTA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Mentor de IA", "texto": "o que fazer primeiro, até por voz"},
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Revisão espaçada", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Agenda", "texto": "plantões e estudo com o Google Agenda"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
