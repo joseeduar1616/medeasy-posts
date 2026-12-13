@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-13-2027-cinco-passos",
+  "legenda": "Domingo, dezembro acabando e 2027 ainda sem plano? Dá pra montar o ano em 5 passos antes de virar 🗓️\n\nJaneiro chega rápido: a meta fica no caderno, a data da prova fica no edital, os plantões desmontam a semana e a primeira aula do ano some antes de voltar pra revisão.\n\nOs 5 passos: escolher o cronograma (o pronto, o do seu cursinho que a IA lê ou os dois juntos com o ciclo clínico), pôr as datas do curso e da prova, marcar plantões e folgas na agenda (dá pra puxar do Google Agenda), deixar a escada de revisão rodando desde a primeira aula (1 semana, 1 mês, 2, 4 e 6 meses) e olhar o desempenho por área todo domingo. No Cadência Med isso fica tudo num lugar só.\n\nSalva esse post e manda pra quem vai estudar com você em 2027 📌\n\nQual a sua meta número 1 de 2027? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #planejamento2027",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "2027",
+      "titulo": "DOMINGO, DEZEMBRO ACABANDO E {g}2027 AINDA SEM PLANO{/g}",
+      "texto": "5 passos pra <b>deixar o ano montado</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "OS 5 PASSOS",
+      "titulo": "O ANO MONTADO {g}ANTES DE VIRAR{/g}",
+      "texto": "Leva uma tarde de domingo <b>e segura o ano inteiro</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Antes de 1º de janeiro",
+        "itens": [
+          {"titulo": "Escolher o cronograma", "sub": "pronto, do cursinho ou os dois juntos", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Pôr as datas do curso e da prova", "sub": "o ritmo sai dessas datas", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Marcar plantões e folgas", "sub": "na agenda, com o Google Agenda", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Revisão rodando desde a 1ª aula", "sub": "1 semana, 1 mês, 2, 4 e 6 meses", "selo": "4", "cor": "#F5A524"},
+          {"titulo": "Olhar o desempenho todo domingo", "sub": "a área com mais erro ganha tempo", "selo": "5", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM PLANO",
+      "titulo": "JANEIRO CHEGA E {g}A META FICA NO CADERNO{/g}",
+      "texto": "Deixar pra montar depois <b>vira montar em março</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "2027 sem nada pronto",
+        "itens": [
+          {"texto": "A data da prova fica só no edital", "feito": false},
+          {"texto": "O plantão desmonta a semana", "feito": false},
+          {"texto": "A primeira aula some antes da revisão", "feito": false},
+          {"texto": "Ninguém olha a área mais fraca", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CRONOGRAMA",
+      "titulo": "O ANO COMEÇA {g}COM AS DATAS NO LUGAR{/g}",
+      "texto": "Escolhe o cronograma e põe <b>as datas do curso e da prova</b>. O painel acompanha o ritmo.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "bottom", "nota": "Datas do curso e da prova"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "AGENDA",
+      "tag": "PLANTÕES",
+      "titulo": "PLANTÃO E FOLGA {g}JÁ NA SEMANA{/g}",
+      "texto": "Marca os plantões ou <b>puxa do Google Agenda</b>. O estudo entra no tempo que sobra.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "center", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÃO",
+      "tag": "DESDE A 1ª AULA",
+      "titulo": "A PRIMEIRA AULA {g}VOLTA NO DIA CERTO{/g}",
+      "texto": "Cada aula entra na escada: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA 2027",
+      "titulo": "DEZEMBRO MONTADO, {g}2027 NO LUGAR{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Cronograma", "texto": "pronto, do cursinho ou os dois juntos"},
+          {"titulo": "Agenda", "texto": "plantões e folgas, com Google Agenda"},
+          {"titulo": "Revisão espaçada", "texto": "a escada roda desde a primeira aula"},
+          {"titulo": "Desempenho por área", "texto": "a área mais fraca aparece no domingo"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
