@@ -189,7 +189,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 48. ~~A1 · Eu no **primeiro dia de recesso**: um pomodoro de 25 minutos no **Foco** do Cadência Med e o resto do dia livre. Tela: foco. Legenda: "Marca quem jura que vai estudar no recesso"~~ *(saiu em 11/12)*
 ~~49. A2 · (nicho) POV: plantão de sábado no internato e a revisão de hoje são só os flashcards. Abre na cena, carimbo "SÓ ISSO" aos 2 s, aos 4 s os flashcards do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 12/12)*
 ~~50. A1 · Eu escrevendo as **metas de 2027** e o Cadência Med já com a **data da prova** no cronograma. Tela: cronograma. Legenda: "Marca quem já tem meta pra 2027"~~ *(saiu em 13/12)*
-51. A2 · (nicho) POV: acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça. Abre na cena, carimbo "POR ENQUANTO" aos 2 s, aos 4 s a escada de revisão do Cadência Med. Fecha repetindo a primeira frase
+~~51. A2 · (nicho) POV: acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça. Abre na cena, carimbo "POR ENQUANTO" aos 2 s, aos 4 s a escada de revisão do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 14/12)*
 52. A1 · Eu no **recesso**: revisões do **Cadência Med** feitas, sofá liberado. Tela: revisoes. Legenda: "Marca quem tá no sofá desde sexta"
 53. A2 · POV: voltando do hospital a pé e perguntando em voz alta o que estudar hoje. Abre na cena, carimbo "POR VOZ" aos 2 s, aos 4 s o mentor de IA do Cadência Med respondendo. Fecha repetindo a primeira frase
 54. A1 · (nicho) O simulado da turma acabou e meus **erros** já no **caderno do Cadência Med**. Tela: revisoes. Legenda: "Marca quem fez o simulado com você"
