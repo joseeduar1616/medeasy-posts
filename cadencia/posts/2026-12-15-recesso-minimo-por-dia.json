@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-15-recesso-minimo-por-dia",
+  "legenda": "Recesso começou e a revisão não parou? Dá pra descansar sem perder o que você estudou no ano 🧠\n\nSem aula, a rotina some. As revisões vão vencendo, os flashcards ficam parados e em janeiro parece que tudo é novo de novo.\n\nO mínimo por dia no recesso: só as revisões que venceram no dia, flashcards no celular no lugar de rolar o feed, um pomodoro de 25 minutos no Foco, uma prova comentada por semana e, no domingo, uma olhada no desempenho por área. No Cadência Med a escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses) mostra o que venceu, e o resto do dia fica livre.\n\nSalva esse post pro recesso e manda pra quem já tá no sofá 📌\n\nQuanto tempo por dia você vai estudar no recesso? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #recesso",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "RECESSO",
+      "titulo": "RECESSO COMEÇOU E {g}A REVISÃO NÃO PAROU{/g}",
+      "texto": "O mínimo por dia <b>pra não perder o que estudou</b>.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 360, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "O MÍNIMO POR DIA",
+      "titulo": "POUCO, MAS {g}TODO DIA{/g}",
+      "texto": "Cinco coisas pequenas <b>e o resto do dia livre</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "No recesso",
+        "itens": [
+          {"titulo": "Só as revisões que venceram", "sub": "nada além do que a escada marcou", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Flashcards no celular", "sub": "no lugar de rolar o feed", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Um pomodoro de 25 minutos", "sub": "no Foco, e pronto", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Uma prova comentada por semana", "sub": "lendo o comentário de cada questão", "selo": "4", "cor": "#F5A524"},
+          {"titulo": "Domingo: desempenho por área", "sub": "pra saber qual está mais fraca", "selo": "5", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "RECESSO SEM PLANO",
+      "titulo": "PAROU TUDO, {g}JANEIRO PARECE NOVO{/g}",
+      "texto": "As revisões acumulam e <b>o que você estudou no ano vai embora</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {"texto": "Descansar e ver a família", "feito": true},
+          {"texto": "Revisões do dia", "feito": false},
+          {"texto": "Flashcards parados desde sexta", "feito": false},
+          {"texto": "Prova comentada da semana", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "SÓ O QUE {g}VENCEU HOJE{/g}",
+      "texto": "<b>1 semana, 1 mês, 2, 4 e 6 meses</b>. A escada diz o que revisar, e o resto espera.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "NO CELULAR",
+      "tag": "FLASHCARDS COM IA",
+      "titulo": "FLASHCARD {g}NO LUGAR DO FEED{/g}",
+      "texto": "Joga o PDF da aula e <b>a IA monta os cartões</b>. Dá pra revisar no sofá.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "25 MINUTOS",
+      "tag": "FOCO",
+      "titulo": "UM POMODORO {g}E O DIA TÁ FEITO{/g}",
+      "texto": "Liga o Foco, estuda 25 minutos e <b>a sessão fica registrada</b>.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 520, "foco": "top", "nota": "Foco com pomodoro"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRO RECESSO",
+      "titulo": "SALVA O MÍNIMO {g}PRO RECESSO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Foco", "texto": "pomodoro ou tempo corrido"},
+          {"titulo": "Provas comentadas", "texto": "o comentário de cada questão"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
