@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-16-mentor-por-voz",
+  "legenda": "18h, voltando do hospital a pé e sem mão livre pra digitar? Dá pra decidir o que estudar hoje antes de chegar em casa 🎧\n\nDepois do plantão a cabeça cansa e a decisão fica pra depois. Chega em casa, abre o caderno, fecha o caderno, e a noite passa sem saber se era revisão, flashcard ou aula atrasada.\n\nNo Cadência Med você pergunta por voz pro mentor de IA: \"o que eu estudo hoje com o tempo que sobrou?\". Ele olha o seu painel, as revisões que venceram e a sua agenda, e responde o que priorizar. Você chega em casa já sabendo por onde começar.\n\nManda pra aquele amigo que sai do hospital sem saber o que estudar 📌\n\nE você, prefere perguntar por voz ou digitando? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #mentordeia",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "POR VOZ",
+      "tag": "MENTOR DE IA",
+      "titulo": "18H, VOLTANDO DO HOSPITAL {g}SEM MÃO LIVRE PRA DIGITAR{/g}",
+      "texto": "Pergunta em voz alta <b>o que estudar hoje</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 360, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "DEPOIS DO PLANTÃO",
+      "titulo": "TUDO ESPERANDO {g}E NENHUMA DECISÃO{/g}",
+      "texto": "Você sai cansado e <b>ainda tem que escolher por onde começar</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Esperando por você",
+        "itens": [
+          {"titulo": "Revisões que venceram", "sub": "a escada marcou pra hoje", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Flashcards parados", "sub": "desde o último plantão", "selo": "2", "cor": "#46D9F5"},
+          {"titulo": "Aula atrasada", "sub": "do cronograma da semana", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Plantão amanhã cedo", "sub": "e pouco tempo hoje", "selo": "4", "cor": "#F5A524"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "NA VIDA REAL",
+      "tag": "A NOITE PASSA",
+      "titulo": "DECIDE EM CASA {g}E A NOITE ACABA{/g}",
+      "texto": "Abre o caderno, pensa no que fazer, e <b>o tempo que sobrou vai embora</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {"texto": "Chegar em casa e tomar banho", "feito": true},
+          {"texto": "Escolher o que estudar", "feito": false},
+          {"texto": "Revisões do dia", "feito": false},
+          {"texto": "Flashcards antes de dormir", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "MENTOR DE IA POR VOZ",
+      "titulo": "PERGUNTA {g}NO CAMINHO{/g}",
+      "texto": "\"O que eu estudo hoje?\" <b>Ele responde o que priorizar</b> com o tempo que sobrou.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "top", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O QUE ELE LÊ",
+      "tag": "SEU PAINEL",
+      "titulo": "ELE OLHA {g}O SEU DIA{/g}",
+      "texto": "Tempo estudado, questões, ritmo e <b>a agenda de hoje</b> entram na resposta.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 520, "foco": "top", "nota": "Tela Hoje"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "A AGENDA",
+      "tag": "PLANTÃO NA SEMANA",
+      "titulo": "O PLANTÃO {g}JÁ TÁ NA CONTA{/g}",
+      "texto": "Com a agenda ligada ao Google Agenda, <b>ele sabe quanto tempo você tem</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "top", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "CADÊNCIA MED",
+      "tag": "CHEGA EM CASA SABENDO",
+      "titulo": "PERGUNTA, {g}OUVE E ESTUDA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Mentor de IA", "texto": "por texto ou por voz"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Agenda", "texto": "com Google Agenda e horas de plantão"},
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
