@@ -192,7 +192,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 ~~51. A2 · (nicho) POV: acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça. Abre na cena, carimbo "POR ENQUANTO" aos 2 s, aos 4 s a escada de revisão do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 14/12)*
 ~~52. A1 · Eu no **recesso**: revisões do **Cadência Med** feitas, sofá liberado. Tela: revisoes. Legenda: "Marca quem tá no sofá desde sexta"~~ *(saiu em 15/12)*
 53. A2 · POV: voltando do hospital a pé e perguntando em voz alta o que estudar hoje. Abre na cena, carimbo "POR VOZ" aos 2 s, aos 4 s o mentor de IA do Cadência Med respondendo. Fecha repetindo a primeira frase
-54. A1 · (nicho) O simulado da turma acabou e meus **erros** já no **caderno do Cadência Med**. Tela: revisoes. Legenda: "Marca quem fez o simulado com você"
+~~54. A1 · (nicho) O simulado da turma acabou e meus **erros** já no **caderno do Cadência Med**. Tela: revisoes. Legenda: "Marca quem fez o simulado com você"~~ *(saiu em 17/12)*
 55. A2 · POV: última sexta antes do Natal e a semana que vem já tá montada. Abre na cena, carimbo "SEMANA DO NATAL" aos 2 s, aos 4 s a agenda do Cadência Med com plantão e viagem. Fecha repetindo a primeira frase
 56. A1 · (nicho) Eu jogando o **PDF do protocolo** no Cadência Med e virando **flashcard**. Tela: cartoes_ia. Legenda: "Marca quem já recebeu o PDF do primeiro rodízio"
 57. A2 · POV: domingo 20h e o Foco mostra quanto você estudou no recesso. Abre na cena, carimbo "RECESSO" aos 2 s, aos 4 s a tela do Foco do Cadência Med. Fecha repetindo a primeira frase
