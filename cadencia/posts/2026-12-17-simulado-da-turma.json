@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-17-simulado-da-turma",
+  "legenda": "Sábado, 12h, o simulado da turma acabou e o grupo só fala da nota. E as questões que você errou, pra onde vão? 📝\n\nA nota mostra onde você está hoje. O que faz a próxima subir são os erros, e eles somem do mesmo jeito que apareceram se ninguém volta neles.\n\nOs 5 passos depois do simulado: olhar o desempenho por área antes da nota, mandar as erradas pro caderno de erros, deixar a escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses) marcar a volta delas, fazer flashcard do que errou e já colocar o próximo simulado com a mesma turma na agenda. No Cadência Med tudo isso fica no mesmo lugar.\n\nSalva esse post pro próximo simulado e manda pra turma que fez com você 📌\n\nQual área você mais errou no último simulado? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "SÁBADO, 12H",
+      "titulo": "O SIMULADO ACABOU E O GRUPO {g}SÓ FALA DA NOTA{/g}",
+      "texto": "5 passos pra <b>virar o resultado em revisão</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "materias",
+        "altura": 360,
+        "foco": "top"
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "DEPOIS DO SIMULADO",
+      "titulo": "5 PASSOS {g}ANTES DA NOTA{/g}",
+      "texto": "O que fazer <b>no mesmo dia do simulado</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Depois do simulado",
+        "itens": [
+          {
+            "titulo": "Desempenho por área",
+            "sub": "antes de olhar a nota",
+            "selo": "1",
+            "cor": "#2DD4A0"
+          },
+          {
+            "titulo": "As erradas pro caderno de erros",
+            "sub": "anotando por que errou",
+            "selo": "2",
+            "cor": "#46D9F5"
+          },
+          {
+            "titulo": "A escada marca a volta",
+            "sub": "1 semana, 1 mês, 2, 4 e 6 meses",
+            "selo": "3",
+            "cor": "#A86BFF"
+          },
+          {
+            "titulo": "Flashcard do que errou",
+            "sub": "pra revisar no celular",
+            "selo": "4",
+            "cor": "#F5A524"
+          },
+          {
+            "titulo": "Próximo simulado na agenda",
+            "sub": "com a mesma turma",
+            "selo": "5",
+            "cor": "#F2557A"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "O PROBLEMA",
+      "tag": "SÓ A NOTA",
+      "titulo": "CONFERIU A NOTA, {g}OS ERROS FICARAM{/g}",
+      "texto": "Sem voltar nas erradas, <b>o mesmo erro aparece no próximo simulado</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "itens": [
+          {
+            "texto": "Conferir a nota",
+            "feito": true
+          },
+          {
+            "texto": "Comparar com a turma no grupo",
+            "feito": true
+          },
+          {
+            "texto": "Ver em que área errou mais",
+            "feito": false
+          },
+          {
+            "texto": "Anotar as questões erradas",
+            "feito": false
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "O QUE VOCÊ ERROU {g}VOLTA NA DATA CERTA{/g}",
+      "texto": "A aula do tema que você errou entra na escada: <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "revisoes",
+        "altura": 520,
+        "foco": "top",
+        "nota": "Escada de revisão"
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "POR ÁREA",
+      "tag": "MATÉRIAS E TEMAS",
+      "titulo": "ACHA {g}O TEMA QUE PESOU{/g}",
+      "texto": "Aulas e tópicos com filtro por área. <b>Você vê o que rever</b> antes do próximo simulado.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "materias",
+        "altura": 520,
+        "foco": "top",
+        "nota": "Matérias e temas"
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "ATÉ O PRÓXIMO",
+      "tag": "TELA HOJE",
+      "titulo": "SEU RITMO {g}ATÉ O PRÓXIMO{/g}",
+      "texto": "Tempo estudado, questões e projeção: <b>tudo na tela Hoje</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "hoje",
+        "altura": 520,
+        "foco": "top",
+        "nota": "Tela Hoje"
+      }
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRO PRÓXIMO SIMULADO",
+      "titulo": "SALVA OS 5 PASSOS {g}PRO PRÓXIMO SIMULADO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {
+            "titulo": "Simulados com a turma",
+            "texto": "pra comparar com quem estuda junto"
+          },
+          {
+            "titulo": "Caderno de erros",
+            "texto": "as questões que você errou"
+          },
+          {
+            "titulo": "Desempenho por área",
+            "texto": "qual área tá mais fraca"
+          },
+          {
+            "titulo": "Escada de revisão",
+            "texto": "1 semana, 1 mês, 2, 4 e 6 meses"
+          }
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
