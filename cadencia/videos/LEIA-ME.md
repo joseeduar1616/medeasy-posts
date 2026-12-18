@@ -37,6 +37,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v28.js` | Meme animado de nicho: POV última aula do 4º ano e o internato começa em janeiro, carimbo JANEIRO e a tela real da agenda | 11,5 s |
 | `v29.js` | Meme animado de nicho: POV plantão de sábado no internato e a revisão de hoje são só os flashcards, carimbo SÓ ISSO e a tela real de flashcards com IA | 11,5 s |
 | `v30.js` | Meme animado de nicho: POV acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça, carimbo POR ENQUANTO e a tela real da escada de revisão | 11,5 s |
+| `v31.js` | Meme animado: POV última sexta antes do Natal e a semana que vem já tá montada, carimbo SEMANA DO NATAL e a tela real da agenda | 11,5 s |
 
 ## Como gerar
 
