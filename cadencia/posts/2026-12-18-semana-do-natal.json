@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-18-semana-do-natal",
+  "legenda": "Plantão no dia 24, viagem no dia 25 e a revisão no meio. Como encaixa? 🎄\n\nNa semana do Natal o estudo costuma ficar pro tempo que sobrar, e esse tempo quase nunca aparece. Aí a primeira segunda depois da festa começa com revisão acumulada.\n\nDá pra deixar a semana montada hoje: plantão e viagem na agenda (dá pra puxar do Google Agenda), o mentor de IA dizendo o que priorizar nos horários livres, flashcards no celular pra estrada e a escada de revisão guardando a data de cada aula (1 semana, 1 mês, 2, 4 e 6 meses). E a ceia fica livre.\n\nManda pra quem também pegou plantão no Natal 📌\n\nVocê vai estar de plantão, na estrada ou em casa no dia 24? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #plantao",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "SEMANA DO NATAL",
+      "tag": "24 E 25 DE DEZEMBRO",
+      "titulo": "PLANTÃO DIA 24, VIAGEM DIA 25 E {g}REVISÃO NO MEIO{/g}",
+      "texto": "Como deixar a semana <b>montada antes da ceia</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "A SEMANA REAL",
+      "titulo": "A SEMANA DO NATAL {g}JÁ VEM CHEIA{/g}",
+      "texto": "Sobra um pouco de tempo na segunda, na terça e no fim de semana. <b>Sem plano, ele some</b>.",
+      "ui": {
+        "tipo": "semana",
+        "titulo": "Exemplo: 21 a 27 de dezembro",
+        "dias": [
+          {"d": "SEG", "blocos": [{"t": "Enferm.", "cor": "#46D9F5"}]},
+          {"d": "TER", "blocos": [{"t": "Enferm.", "cor": "#46D9F5"}]},
+          {"d": "QUA", "blocos": [{"t": "Mala", "cor": "#F5A524"}]},
+          {"d": "QUI", "blocos": [{"t": "Plantão 12h", "cor": "#F2557A"}]},
+          {"d": "SEX", "blocos": [{"t": "Viagem", "cor": "#A86BFF"}]},
+          {"d": "SÁB", "blocos": [{"t": "Família", "cor": "#C9C3DE"}]},
+          {"d": "DOM", "blocos": [{"t": "Volta", "cor": "#A86BFF"}]}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "DEPOIS DA FESTA",
+      "titulo": "SEGUNDA CHEGA E {g}TUDO ACUMULOU{/g}",
+      "texto": "Uma semana sem olhar a revisão <b>pesa na semana seguinte</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Natal sem nada montado",
+        "itens": [
+          {"texto": "Levar o caderno na mala", "feito": true},
+          {"texto": "Abrir o caderno na viagem", "feito": false},
+          {"texto": "Fazer as revisões que venceram", "feito": false},
+          {"texto": "Saber por onde recomeçar", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "AGENDA",
+      "titulo": "PLANTÃO E VIAGEM {g}ENTRAM PRIMEIRO{/g}",
+      "texto": "Põe os dois na agenda ou <b>puxa do Google Agenda</b>. O estudo fica com os horários livres.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "bottom", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "MENTOR DE IA",
+      "tag": "O QUE PRIORIZAR",
+      "titulo": "PERGUNTA O QUE {g}CABE NA SEMANA{/g}",
+      "texto": "Ele olha suas revisões atrasadas e sua rotina e <b>diz por onde começar</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÕES",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "A CEIA PASSA, {g}A DATA FICA GUARDADA{/g}",
+      "texto": "Cada aula volta em <b>1 semana, 1 mês, 2, 4 e 6 meses</b>. O que venceu aparece marcado quando você voltar.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 500, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "BOAS FESTAS",
+      "tag": "ANTES DO DIA 24",
+      "titulo": "MONTA HOJE E {g}CURTE A CEIA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Agenda", "texto": "plantão e viagem, com Google Agenda"},
+          {"titulo": "Mentor de IA", "texto": "o que priorizar, até por voz"},
+          {"titulo": "Flashcards", "texto": "no celular, pra usar na viagem"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
