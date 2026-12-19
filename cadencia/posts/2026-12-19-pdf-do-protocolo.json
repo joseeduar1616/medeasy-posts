@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-19-pdf-do-protocolo",
+  "legenda": "Sábado, 10h, e o PDF dos protocolos do primeiro rodízio chegou no grupo. Você já abriu ou só mandou um joinha? 👀\n\nO arquivo cai no grupo, todo mundo salva e ele some no meio das conversas. Aí o rodízio começa em janeiro e a leitura fica pra noite da véspera.\n\nDá pra adiantar hoje: no Cadência Med você joga o PDF e a IA separa o conteúdo em perguntas e respostas, você escolhe o estilo do cartão e estuda pelo celular. A matéria do rodízio entra no cronograma do ciclo clínico, e cada aula volta na escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses).\n\nManda pra quem vai dividir o primeiro rodízio com você 📌\n\nQual o seu primeiro rodízio em janeiro? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #flashcards",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "SÁBADO, 10H",
+      "titulo": "O PDF DO PRIMEIRO RODÍZIO {g}CHEGOU NO GRUPO{/g}",
+      "texto": "Como transformar o protocolo em <b>flashcard antes de janeiro</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "NO GRUPO DA TURMA",
+      "titulo": "TODO MUNDO SALVA, {g}NINGUÉM ABRE{/g}",
+      "texto": "O arquivo chega, ganha um joinha e <b>some no meio das conversas</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Exemplo: arquivos do rodízio",
+        "itens": [
+          {"titulo": "Protocolos do rodízio.pdf", "sub": "chegou hoje, 10h", "selo": "não lido", "cor": "#A86BFF", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"},
+          {"titulo": "Escala de janeiro.pdf", "sub": "chegou ontem", "selo": "salvo", "cor": "#46D9F5"},
+          {"titulo": "Roteiro de evolução.pdf", "sub": "chegou na quinta", "selo": "não lido", "cor": "#F5A524", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "PRIMEIRO DIA",
+      "titulo": "A LEITURA FICA {g}PRA VÉSPERA{/g}",
+      "texto": "Você lê tudo de uma vez e, no dia seguinte, <b>só lembra do começo</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Noite antes do rodízio",
+        "itens": [
+          {"texto": "Separar o jaleco e o estetoscópio", "feito": true},
+          {"texto": "Achar o PDF no meio do grupo", "feito": true},
+          {"texto": "Ler o protocolo inteiro", "feito": false},
+          {"texto": "Lembrar dele na enfermaria", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "FLASHCARDS COM IA",
+      "titulo": "JOGA O PDF E {g}A IA MONTA OS CARTÕES{/g}",
+      "texto": "Ela separa o conteúdo em <b>perguntas e respostas</b>, e você escolhe o estilo do cartão.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "CICLO CLÍNICO",
+      "tag": "O RODÍZIO",
+      "titulo": "A MATÉRIA DO RODÍZIO {g}ENTRA NO CRONOGRAMA{/g}",
+      "texto": "Segue o ciclo clínico, a residência ou <b>os dois juntos</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "top", "nota": "Qual cronograma você segue"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÕES",
+      "tag": "ESCADA DE REVISÃO",
+      "titulo": "E TUDO VOLTA {g}NO DIA CERTO{/g}",
+      "texto": "<b>1 semana, 1 mês, 2, 4 e 6 meses</b>. Você revisa antes de esquecer, mesmo já no próximo rodízio.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 500, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "ANTES DE JANEIRO",
+      "titulo": "O PDF CHEGOU HOJE, {g}O CARTÃO SAI HOJE{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Ciclo clínico", "texto": "sozinho ou junto com a residência"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Agenda", "texto": "estágio e plantão, com Google Agenda"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
