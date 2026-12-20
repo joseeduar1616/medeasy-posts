@@ -3,15 +3,14 @@
 Quem atualiza: o agente "Viralização e plano da semana" (domingo, 17:44) com o skill `insta-viralizacao`.
 Os agentes diários leem este arquivo antes de criar o post.
 
-## Padrões que os números mostraram (leitura de 13/12/2026, 17:44)
+## Padrões que os números mostraram (leitura de 20/12/2026, 17:44)
 
 O Windsor segue recusando todas as leituras ("reads are paused": o plano grátis aceita 1 conta e há 13 conectadas,
-2 facebook, 2 instagram e 9 instagram_public). É a sexta semana sem número: os posts de 06/11 a 13/12, a campanha
+2 facebook, 2 instagram e 9 instagram_public). É a sétima semana sem número: os posts de 06/11 a 20/12, a campanha
 da Black, os anúncios e os perfis do nicho ficaram sem leitura. Os padrões abaixo continuam os da última leitura real
-(números do `historico.md` até 06/11 de manhã) e nenhum número novo foi escrito aqui. Os 14 posts de 07 a 13/12
-saíram todos como o plano pediu (feed e story em todos os memes, a publicação pelo Windsor segue funcionando), mas
-ninguém sabe se renderam mais. Dos perfis do nicho, 5 aparecem agora como inativos no Windsor (pedem login de novo):
-grupomedcof, Grupomedtask, prontuariomedico, vidaderesidente e voce.residente.
+(números do `historico.md` até 06/11 de manhã) e nenhum número novo foi escrito aqui. De 14 a 20/12 saíram 13 dos 14
+posts do plano: o meme A2 "por voz" de qua 16/12 (memes 53) não saiu e não tem registro de execução. A publicação pelo
+Windsor e o histórico de ações (`get_action_history`) seguem funcionando, só a leitura de números está parada.
 
 1. **O teto segue em uns 30 contas.** Os carrosséis de 02, 04 e 05/11 tiveram 28, 29 e 25 contas, e os A1 de 03 e
    05/11, 29 cada. Em 30 dias só passaram de 300 o Reel "Você sobreviveria a uma semana de internato?" (25/10, 665)
@@ -46,9 +45,9 @@ Trazem dados: `estrategiamed`, `medway.residenciamedica`, `memesforstressedmedst
 `media_comments_count`, `media_permalink` com filtro de curtidas (`gte` 1500) e depois as legendas só dos maiores.
 Em 08 e 15/11 a leitura deles também veio pausada (mesmo motivo do plano grátis).
 
-## O que mudar a partir de 14/12
+## O que mudar a partir de 21/12
 
-- **Primeiro: ligar o Windsor de novo.** Seis semanas sem leitura. Os planos de 15/11 a 20/12 repetem o que funcionou
+- **Primeiro: ligar o Windsor de novo.** Sete semanas sem leitura. Os planos de 15/11 a 27/12 repetem o que funcionou
   em outubro sem saber se ainda funciona. Pra voltar no plano grátis precisa ficar só 1 conta conectada (sai tudo do
   instagram_public e as contas a mais de facebook e instagram, fica a do instagram 17841456884640989), ou trocar de
   plano em https://onboard.windsor.ai/app/pricing. Se der pra pagar o Basic, vale manter a conta de anúncio
@@ -56,51 +55,53 @@ Em 08 e 15/11 a leitura deles também veio pausada (mesmo motivo do plano gráti
 - **Segue valendo:** A2 abre na cena com "POV:", carimbo aos 2 s, tela do app até os 5 s, 8 a 12 s e o fim repetindo
   a primeira frase. A1 puxa pro social (turma, preceptor, grupo) e a legenda pede "Marca quem...". Capa de carrossel
   com cena e hora, nunca pergunta genérica.
-- **Volta o caderno de erros.** Foi a capa que mais trouxe visita ao perfil em outubro (26/10, 3 visitas) e saiu só uma
-  vez desde então (meme de 26/11). Nesta semana ele entra em 3 posts (seg, qui e dom), sempre ligado à prova antiga
-  ou ao simulado com a turma.
-- **Funções pouco usadas que entram:** mentor de IA por voz (qua), simulados com a turma e desempenho por área (qui),
-  provas comentadas (dom), flashcards do PDF do protocolo do rodízio (sáb).
-- **Dezembro, reta final:** semana antes do Natal, recesso, fim do 4º ano e internato em janeiro. Sem data de prova,
-  resultado nem banca, porque não temos a fonte aqui.
+- **Capa curta.** Em 15, 17, 18, 19 e 20/12 o título da pauta não coube e o agente teve que cortar (hora pra etiqueta).
+  Nesta semana a capa já vem com até 8 palavras e a hora vai na etiqueta.
+- **Volta o A2 "por voz" (memes 53),** que ficou sem sair em 16/12. Entra na terça.
+- **Semana do Natal e do Ano Novo:** viagem de fim de ano (ter), plantão no dia 24 (qui), Natal (sex), turma espalhada
+  no recesso (sáb) e a primeira semana de 2027, que começa numa sexta (dom). Sem data de prova, resultado nem banca,
+  porque não temos a fonte aqui.
+- **Funções pouco usadas que entram:** desempenho por área (seg), mentor de IA por voz (ter e qui), caderno de erros
+  com as provas do internato (qua), salas com amigos sem ranking no meme (sáb).
 - **Parar:** capa em pergunta genérica, A2 com "Você sobreviveria" sem cena, A1 de função do app sem situação,
   tabela das 5 áreas, a mesma tela de capa dois dias seguidos, meme de ranking, meme de parente no Natal (mãe em
-  29/11, avó em 05/12) e meme de ceia com revisão (já saiu em 08/12).
+  29/11, avó em 05/12) e meme de ceia com revisão (já saiu em 08/12). Capa com mais de 8 palavras.
 
 ## Sugestões de perfil (o José troca no app)
 
 - **Bio (se ainda tiver o "manda BLACK"):** voltar pra "App de estudos pra residência, internato e ENAMED ·
   cronograma, revisão e flashcards num lugar só · 3 dias grátis, sem cartão 👇".
-- **Horário:** sem dado novo desde 06/11. De 07 a 13/12 tudo saiu entre 09:52 e 09:58 e entre 14:54 e 14:57. Fica
-  09:52 e 14:52 até ter leitura pra comparar.
+- **Horário:** sem dado novo desde 06/11. De 14 a 20/12 tudo saiu entre 09:52 e 09:58 e entre 14:54 e 14:57. Fica
+  09:52 e 14:52 até ter leitura pra comparar. Na quinta 24 e na sexta 25 o horário fica igual, porque não há número
+  que mostre que outro rende mais.
 - **Fixar 3 posts:** "Cronograma na planilha..." (03/10, 660 contas, 12 seguidores), "Terminou a aula. E agora?"
   (03/10, 515 contas, 41 visitas ao perfil) e "Você sobreviveria a uma semana de internato?" (25/10, 665 contas).
   Se o Windsor voltar, trocar algum deles pelo post da Black que mais trouxe conversa.
 
 
-## Plano da semana de 14/12 a 20/12
+## Plano da semana de 21/12 a 27/12
 
-Pauta = carrosséis do `pautas.md` (51 a 57), memes = "Memes que divulgam" (51 a 57). O meme alterna A1 e A2 (13/12
-foi A1, então segunda é A2). Nicho internato e ENAMED: seg, qui e sáb (carrossel e meme nos três dias). Pra salvar:
-ter, qui e dom, com a lista inteira no slide 2 e o "salva" só no último slide. A capa não repete a tela do dia
-anterior (13/12 foi cronograma). Todo meme leva "Cadência Med" no texto e a tela real do app. A última linha da
-legenda é "Teste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br".
+Pauta = carrosséis do `pautas.md` (58 a 64), memes = "Memes que divulgam" (53, 58 a 63). O meme alterna A1 e A2
+(20/12 foi A2, então segunda é A1). Nicho internato e ENAMED: seg, qua e sáb (carrossel e meme nos três dias). Pra
+salvar: ter, sex e dom, com a lista inteira no slide 2 e o "salva" só no último slide. A capa não repete a tela do dia
+anterior (20/12 foi Hoje). A capa tem até 8 palavras e a hora vai na etiqueta. Todo meme leva "Cadência Med" no texto e
+a tela real do app. A última linha da legenda é "Teste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br".
 
 | Dia | 09:52 carrossel (pauta e gancho da capa) | 14:52 meme (formato e texto) |
 |---|---|---|
-| seg 14 | (nicho) Acabou o 4º ano: o ciclo clínico entra na escada de revisão antes do internato, e o que errou nas provas vai pro caderno de erros (pauta 51). Capa: "Segunda, 9h, primeira semana sem aula do 4º ano" Prints: revisoes (capa), cronograma (ciclo clínico), materias | A2 (nicho) · "POV: acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça" (memes 51). Cena no quadro 0, carimbo "POR ENQUANTO" aos 2 s, escada de revisão do Cadência Med aos 4 s, fim repete a primeira frase |
-| ter 15 | (pra salvar) Recesso: o mínimo por dia pra não perder o que estudou, em 5 itens (pauta 52). Capa: "Recesso começou e a escada de revisão continua subindo" Slide 2 com os 5 itens inteiros. Prints: foco (capa), revisoes, cartoes_ia | A1 · "Eu no **recesso**: revisões do **Cadência Med** feitas, sofá liberado" (memes 52). Tela: revisoes. Legenda: "Marca quem tá no sofá desde sexta" |
-| qua 16 | Mentor de IA por voz: perguntar o que estudar voltando do hospital, sem digitar (pauta 53). Capa: "18h, voltando do hospital a pé e sem mão livre pra digitar" Prints: assistente (capa), hoje, rotina | A2 · "POV: voltando do hospital a pé e perguntando em voz alta o que estudar hoje" (memes 53). Cena no quadro 0, carimbo "POR VOZ" aos 2 s, mentor de IA do Cadência Med aos 4 s, fim repete a primeira frase |
-| qui 17 | (nicho, pra salvar) Simulado com a turma: 5 passos pra transformar o resultado em revisão (pauta 54). Capa: "Sábado, 12h, o simulado da turma acabou e o grupo só fala da nota" Slide 2 com os 5 passos inteiros. Prints: materias (capa), revisoes, hoje | A1 (nicho) · "O simulado da turma acabou e meus **erros** já no **caderno do Cadência Med**" (memes 54). Tela: revisoes. Legenda: "Marca quem fez o simulado com você" |
-| sex 18 | Semana do Natal com plantão no dia 24 e viagem no dia 25: a agenda montada antes, com a revisão no meio (pauta 55). Capa: "Plantão no dia 24, viagem no dia 25 e a revisão no meio" Prints: rotina (capa), assistente, revisoes | A2 · "POV: última sexta antes do Natal e a semana que vem já tá montada" (memes 55). Cena no quadro 0, carimbo "SEMANA DO NATAL" aos 2 s, agenda do Cadência Med aos 4 s, fim repete a primeira frase |
-| sáb 19 | (nicho) Internato em janeiro: o PDF dos protocolos do primeiro rodízio vira flashcard pela IA e entra na escada (pauta 56). Capa: "Sábado, 10h, o PDF dos protocolos do primeiro rodízio chegou no grupo" Prints: cartoes_ia (capa), revisoes, cronograma (ciclo clínico) | A1 (nicho) · "Eu jogando o **PDF do protocolo** no Cadência Med e virando **flashcard**" (memes 56). Tela: cartoes_ia. Legenda: "Marca quem já recebeu o PDF do primeiro rodízio" |
-| dom 20 | (pra salvar) Prova antiga além do gabarito: 4 passos com as provas comentadas e o caderno de erros (pauta 57). Capa: "Domingo, 15h, prova antiga feita e só o gabarito conferido" Slide 2 com os 4 passos inteiros. Prints: hoje (capa), revisoes, assistente | A2 · "POV: domingo 20h e o Foco mostra quanto você estudou no recesso" (memes 57). Cena no quadro 0, carimbo "RECESSO" aos 2 s, tela do Foco do Cadência Med aos 4 s, fim repete a primeira frase |
+| seg 21 | (nicho) Primeiro rodízio é Pediatria e a Pediatria do 3º ano ficou longe: o desempenho por área mostra o que está fraco e a área entra no ciclo clínico (pauta 58). Etiqueta "Segunda, 7h". Capa: "Primeiro rodízio: Pediatria. O 3º ano ficou longe" Prints: materias (capa), cronograma (ciclo clínico), cartoes_ia | A1 (nicho) · "Eu no **primeiro plantão do internato** com os **flashcards** do Cadência Med no bolso" (memes 58). Tela: cartoes_ia. Legenda: "Marca quem começa o internato em janeiro" |
+| ter 22 | (pra salvar) Viagem de fim de ano: 4 coisas pra fazer no celular na estrada (pauta 59). Etiqueta "Terça, 6h". Capa: "8 horas de estrada até a família" Slide 2 com os 4 itens inteiros. Prints: cartoes_ia (capa), revisoes, assistente | A2 · "POV: voltando do hospital a pé e perguntando em voz alta o que estudar hoje" (memes 53, o que não saiu em 16/12). Cena no quadro 0, carimbo "POR VOZ" aos 2 s, mentor de IA do Cadência Med aos 4 s, fim repete a primeira frase |
+| qua 23 | (nicho) As provas do internato de 2026: as erradas vão pro caderno de erros e voltam pela escada antes do ENAMED (pauta 60). Etiqueta "Quarta, 10h". Capa: "Provas do internato de 2026 ainda na pasta" Prints: revisoes (capa), materias, assistente | A1 (nicho) · "Eu guardando os **erros das provas do internato** no Cadência Med antes de **2027**" (memes 59). Tela: revisoes. Legenda: "Marca quem já fechou as provas do internato" |
+| qui 24 | Plantão no dia 24: 3 pausas de 15 minutos com flashcards, revisão vencida e o mentor de IA por voz (pauta 61). Etiqueta "24/12, 19h". Capa: "Plantão no dia 24 e só 3 pausas" Prints: foco (capa), cartoes_ia, assistente | A2 · "POV: dia 24, 22h, de plantão e o hospital em silêncio" (memes 60). Cena no quadro 0, carimbo "DIA 24" aos 2 s, Foco do Cadência Med com 25 minutos aos 4 s, fim repete a primeira frase |
+| sex 25 | (pra salvar) Revisão acumulada no fim de ano: 4 passos pra zerar sem virar a noite (pauta 62). Etiqueta "Sexta, Natal". Capa: "Natal e as revisões vencidas acumulando" Slide 2 com os 4 passos inteiros. Prints: revisoes (capa), cartoes_ia, assistente | A1 · "Eu abrindo o Cadência Med no **dia 25** e a **revisão de hoje** é uma só" (memes 61). Tela: revisoes. Legenda: "Marca quem abriu o app no Natal" |
+| sáb 26 | (nicho) A turma do internato espalhada no recesso e a sala com os amigos mantendo o ritmo pelas horas líquidas (pauta 63). Etiqueta "Sábado, 9h". Capa: "A turma do internato, cada um numa cidade" Prints: foco (capa), hoje, rotina | A2 (nicho) · "POV: você disse 'a revisão do internato eu faço em janeiro'" (memes 62, a partir do 10). Cena no quadro 0, carimbo "JANEIRO" aos 2 s, escada de revisão do Cadência Med (1 semana, 1 mês, 2, 4 e 6 meses) aos 4 s, fim repete a primeira frase |
+| dom 27 | (pra salvar) A primeira semana de 2027 começa numa sexta: 5 passos pra montar ela hoje (pauta 64). Etiqueta "Domingo, 21h". Capa: "2027 começa sexta e a semana em branco" Slide 2 com os 5 passos inteiros. Prints: rotina (capa), assistente, revisoes | A1 · "Eu montando a **primeira semana de 2027** no Cadência Med enquanto a turma decide o **réveillon**" (memes 63). Tela: rotina. Legenda: "Marca quem passa o réveillon de plantão" |
 
-Pergunta da legenda pra cada dia (uma palavra ou número): seg "Qual área do 4º ano você mais esqueceu?", ter
-"Quantas revisões por dia no recesso?", qua "Voz ou texto?", qui "Qual área você mais errou?", sex "Plantão no Natal
-ou no Ano Novo?", sáb "Qual o primeiro rodízio?", dom "Quantas provas antigas você já fez?".
+Pergunta da legenda pra cada dia (uma palavra ou número): seg "Qual o seu primeiro rodízio?", ter "Quantas horas de
+viagem?", qua "Qual área você mais errou em 2026?", qui "Plantão no dia 24 ou no dia 31?", sex "Quantas revisões
+venceram hoje?", sáb "De que cidade você estuda no recesso?", dom "Qual o primeiro compromisso de 2027?".
 
-Ideias de vídeo pro José: um vídeo de texto animado (`videos/`) "Simulado da turma acabou e o grupo só fala da nota",
-até 12 s, cena no quadro 0, carimbo "E OS ERROS?" aos 2 s, desempenho por área e caderno de erros aos 4 s. E um
-roteiro pra gravar de cara: ele andando na rua de jaleco com fone, falando "o que eu estudo hoje?" pro celular,
-corte aos 2 s pra resposta do mentor de IA na tela, fim repetindo a pergunta e o "Teste 3 dias grátis".
+Ideias de vídeo pro José: um vídeo de texto animado (`videos/`) "Plantão no dia 24 e 3 pausas de 15 minutos", até
+12 s, cena no quadro 0, carimbo "3 PAUSAS" aos 2 s, flashcards e Foco aos 4 s. E um roteiro pra gravar de cara: ele
+na rodoviária ou no carro parado, abrindo os flashcards no celular, corte aos 2 s pra tela de flashcards com IA, fim
+com "8 horas de estrada" repetindo a frase do começo e o "Teste 3 dias grátis".
