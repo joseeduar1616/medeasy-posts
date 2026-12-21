@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-21-rodizio-pediatria",
+  "legenda": "Primeiro rodízio do internato é Pediatria e a Pediatria do 3º ano ficou lá atrás? Dá pra trazer ela de volta antes de janeiro 🩺\n\nVocê viu as aulas uma vez, fez a prova e seguiu pro próximo semestre. Agora o rodízio começa, o preceptor pergunta e você nem lembra qual tema ficou mais fraco.\n\nO caminho: olhar no desempenho por área o que está mais fraco, pôr a Pediatria no cronograma do ciclo clínico, mandar o PDF das aulas paradas pra IA montar os flashcards e deixar a escada de revisão trazer tudo de volta (1 semana, 1 mês, 2, 4 e 6 meses). No Cadência Med isso fica num lugar só.\n\nManda pra quem também começa o internato pela Pediatria 📌\n\nQual é o seu primeiro rodízio? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #pediatria",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "SEGUNDA, 7H",
+      "titulo": "PRIMEIRO RODÍZIO: PEDIATRIA. {g}O 3º ANO FICOU LONGE{/g}",
+      "texto": "Como trazer a área de volta <b>antes do rodízio</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "O QUE FICOU DO 3º ANO",
+      "titulo": "A PEDIATRIA {g}PAROU NO 3º ANO{/g}",
+      "texto": "E o rodízio <b>começa como se você lembrasse de tudo</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Pediatria, do 3º ano até hoje",
+        "itens": [
+          {"titulo": "Aulas vistas uma vez só", "sub": "e nunca mais revistas", "selo": "3º ANO", "cor": "#A86BFF"},
+          {"titulo": "Questões erradas na prova", "sub": "sem saber de qual tema", "selo": "PROVA", "cor": "#F2557A"},
+          {"titulo": "Rodízio começando", "sub": "e o preceptor perguntando", "selo": "AGORA", "cor": "#46D9F5"},
+          {"titulo": "As outras 4 áreas", "sub": "também esperando revisão", "selo": "ENAMED", "cor": "#2DD4A0"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "PRIMEIRA SEMANA",
+      "titulo": "O HOSPITAL CHEGA {g}ANTES DA REVISÃO{/g}",
+      "texto": "Sem saber o que está fraco, <b>cada noite começa do zero</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Primeira semana de Pediatria",
+        "itens": [
+          {"texto": "Chegar no hospital às 7h", "feito": true},
+          {"texto": "Ambulatório e enfermaria", "feito": true},
+          {"texto": "Saber qual tema está mais fraco", "feito": false},
+          {"texto": "Rever a Pediatria do 3º ano", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CICLO CLÍNICO",
+      "titulo": "A PEDIATRIA ENTRA {g}NO SEU CRONOGRAMA{/g}",
+      "texto": "O <b>desempenho por área</b> mostra o que está fraco e o ciclo clínico põe a área na semana.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "top", "nota": "Ciclo clínico, residência ou os dois"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "FLASHCARDS",
+      "tag": "AULAS PARADAS",
+      "titulo": "O PDF DA AULA {g}VIRA FLASHCARD{/g}",
+      "texto": "Manda o PDF e a <b>IA monta os cartões</b> no estilo que você escolher.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÃO",
+      "tag": "ATÉ O FIM DO RODÍZIO",
+      "titulo": "A ESCADA TRAZ {g}A ÁREA DE VOLTA{/g}",
+      "texto": "Cada aula volta em <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "INTERNATO",
+      "tag": "PRIMEIRO RODÍZIO",
+      "titulo": "PEDIATRIA EM JANEIRO? {g}COMEÇA A REVISÃO HOJE{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Desempenho por área", "texto": "mostra a área mais fraca"},
+          {"titulo": "Ciclo clínico", "texto": "a área entra no cronograma"},
+          {"titulo": "Flashcards com IA", "texto": "montados do PDF da aula"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
