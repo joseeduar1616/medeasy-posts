@@ -39,6 +39,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v30.js` | Meme animado de nicho: POV acabou o 4º ano e o ciclo clínico inteiro ainda tá na cabeça, carimbo POR ENQUANTO e a tela real da escada de revisão | 11,5 s |
 | `v31.js` | Meme animado: POV última sexta antes do Natal e a semana que vem já tá montada, carimbo SEMANA DO NATAL e a tela real da agenda | 11,5 s |
 | `v32.js` | Meme animado: POV domingo 20h, recesso, e o Foco mostra quanto você estudou hoje, carimbo RECESSO e a tela real do Foco | 11,5 s |
+| `v33.js` | Meme animado: POV voltando do hospital a pé e perguntando em voz alta o que estudar hoje, carimbo POR VOZ e a tela real do mentor de IA | 11,5 s |
 
 ## Como gerar
 
