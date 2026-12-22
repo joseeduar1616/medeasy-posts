@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-22-estrada-fim-de-ano",
+  "legenda": "8 horas de estrada até a família e o celular na mão? Dá pra chegar com a revisão do dia feita 🚗\n\nA viagem de fim de ano come o dia inteiro. Você sai cedo, chega à noite e a revisão que venceu fica pra amanhã, que também tem família, ceia e visita.\n\nAs 4 coisas pra fazer no banco do passageiro: os flashcards do dia, só as revisões que venceram, uma questão das provas comentadas e perguntar pro mentor de IA por voz o que priorizar na volta. No Cadência Med fica tudo no mesmo app, no celular.\n\nSalva esse post pra viagem e manda pra quem vai pegar estrada essa semana 📌\n\nQuantas horas de viagem até a sua família? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #viagemdefimdeano",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "TERÇA, 6H",
+      "titulo": "8 HORAS DE ESTRADA {g}ATÉ A FAMÍLIA{/g}",
+      "texto": "4 coisas pra fazer <b>no celular, no banco do passageiro</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "AS 4 COISAS",
+      "titulo": "O QUE FAZER {g}NA ESTRADA{/g}",
+      "texto": "Uma de cada vez, <b>no ritmo da viagem</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Viagem de fim de ano",
+        "itens": [
+          {"titulo": "Os flashcards do dia", "sub": "cabem entre uma parada e outra", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Só as revisões que venceram", "sub": "o resto espera a volta", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Uma questão das provas comentadas", "sub": "e o comentário dela inteiro", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Perguntar o que priorizar na volta", "sub": "pro mentor de IA, por voz", "selo": "4", "cor": "#46D9F5"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM NADA PRONTO",
+      "titulo": "O DIA DA VIAGEM {g}SOME INTEIRO{/g}",
+      "texto": "Sai cedo, chega à noite e a revisão de hoje <b>vira a de amanhã</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Dia de estrada",
+        "itens": [
+          {"texto": "Mala pronta", "feito": true},
+          {"texto": "Playlist da viagem", "feito": true},
+          {"texto": "Revisão que venceu hoje", "feito": false},
+          {"texto": "Plano pra semana da volta", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "SÓ AS VENCIDAS",
+      "titulo": "A ESCADA MOSTRA {g}O QUE VENCEU HOJE{/g}",
+      "texto": "Um toque em <b>só os atrasados</b> e você vê quais aulas revisar. O resto espera a volta.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "MENTOR DE IA",
+      "tag": "POR VOZ",
+      "titulo": "PERGUNTA EM VOZ ALTA {g}O QUE VEM NA VOLTA{/g}",
+      "texto": "Ele olha <b>seu painel e suas revisões</b> e responde o que priorizar.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "FLASHCARDS",
+      "tag": "DO SEU PDF",
+      "titulo": "OS CARTÕES DO DIA {g}JÁ NO CELULAR{/g}",
+      "texto": "A IA monta os flashcards <b>do PDF da aula</b> antes de você sair de casa.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "center"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA VIAGEM",
+      "titulo": "PEGOU ESTRADA? {g}A REVISÃO VAI JUNTO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Flashcards com IA", "texto": "montados do seu PDF"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Provas comentadas", "texto": "o porquê de cada questão"},
+          {"titulo": "Mentor de IA por voz", "texto": "diz o que priorizar na volta"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
