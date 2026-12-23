@@ -204,7 +204,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 ~~56. A1 · (nicho) Eu jogando o **PDF do protocolo** no Cadência Med e virando **flashcard**. Tela: cartoes_ia. Legenda: "Marca quem já recebeu o PDF do primeiro rodízio"~~ *(saiu em 19/12)*
 57. ~~A2 · POV: domingo 20h e o Foco mostra quanto você estudou no recesso. Abre na cena, carimbo "RECESSO" aos 2 s, aos 4 s a tela do Foco do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 20/12, com "estudou hoje")*
 58. ~~A1 · (nicho) Eu no **primeiro plantão do internato** com os **flashcards** do Cadência Med no bolso. Tela: cartoes_ia. Legenda: "Marca quem começa o internato em janeiro"~~ *(saiu em 21/12)*
-59. A1 · (nicho) Eu guardando os **erros das provas do internato** no Cadência Med antes de **2027**. Tela: revisoes. Legenda: "Marca quem já fechou as provas do internato"
+~~59. A1 · (nicho) Eu guardando os **erros das provas do internato** no Cadência Med antes de **2027**. Tela: revisoes. Legenda: "Marca quem já fechou as provas do internato"~~ *(saiu em 23/12)*
 60. A2 · POV: dia 24, 22h, de plantão e o hospital em silêncio. Abre na cena, carimbo "DIA 24" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos. Fecha repetindo a primeira frase
 61. A1 · Eu abrindo o Cadência Med no **dia 25** e a **revisão de hoje** é uma só. Tela: revisoes. Legenda: "Marca quem abriu o app no Natal"
 62. A2 · (nicho) POV: você disse "a revisão do internato eu faço em janeiro". Abre na cena, carimbo "JANEIRO" aos 2 s, aos 4 s a escada de revisão do Cadência Med (1 semana, 1 mês, 2, 4 e 6 meses). Fecha repetindo a primeira frase. Substitui o 10
