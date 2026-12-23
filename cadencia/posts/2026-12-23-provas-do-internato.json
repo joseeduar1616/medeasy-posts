@@ -1,0 +1,95 @@
+{
+  "id": "2026-12-23-provas-do-internato",
+  "legenda": "As provas do internato de 2026 acabaram e as erradas ficaram na pasta? 📂\n\nO ano fecha, a prova vai pra gaveta e as questões que você errou somem junto. Em 2027 vem o ENAMED, com as 5 áreas, e os mesmos temas voltam a cair.\n\nNo Cadência Med as erradas vão pro caderno de erros e voltam pela escada de revisão (1 semana, 1 mês, 2, 4 e 6 meses). O desempenho por área mostra onde você errou mais, e o mentor de IA diz por onde começar.\n\nManda pra quem também fechou as provas do internato essa semana 📌\n\nQual área te deu mais trabalho nas provas desse ano? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "QUARTA, 10H",
+      "titulo": "PROVAS DO INTERNATO DE 2026 {g}AINDA NA PASTA{/g}",
+      "texto": "As erradas <b>podem voltar antes do ENAMED</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "FIM DE ANO",
+      "titulo": "A PROVA ACABOU E {g}FOI PRA GAVETA{/g}",
+      "texto": "Cada rodízio teve a sua prova. As questões erradas <b>ficaram lá dentro</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Exemplo: provas de 2026",
+        "itens": [
+          {"titulo": "Prova do rodízio de Clínica", "sub": "erradas sem revisão", "selo": "na pasta", "cor": "#A86BFF", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"},
+          {"titulo": "Prova do rodízio de Cirurgia", "sub": "erradas sem revisão", "selo": "na pasta", "cor": "#46D9F5", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"},
+          {"titulo": "Prova do rodízio de GO", "sub": "erradas sem revisão", "selo": "na pasta", "cor": "#F5A524", "cor_selo": "rgba(242,85,122,.14)", "cor_texto": "#E0365F"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "EM 2027",
+      "titulo": "O ENAMED COBRA {g}AS 5 ÁREAS{/g}",
+      "texto": "São 100 questões, 20 de cada área. O tema que você errou no rodízio <b>pode voltar na prova</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Depois da última prova",
+        "itens": [
+          {"texto": "Conferir a nota", "feito": true},
+          {"texto": "Mandar no grupo da turma", "feito": true},
+          {"texto": "Rever as questões erradas", "feito": false},
+          {"texto": "Saber qual área foi pior", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "CADERNO DE ERROS",
+      "titulo": "A ERRADA ENTRA {g}NA ESCADA DE REVISÃO{/g}",
+      "texto": "Ela volta em <b>1 semana, 1 mês, 2, 4 e 6 meses</b>. Você revê antes de esquecer de novo.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "DESEMPENHO",
+      "tag": "POR ÁREA",
+      "titulo": "VEJA ONDE {g}VOCÊ ERROU MAIS{/g}",
+      "texto": "As 5 áreas na mesma tela, <b>com o que já foi e o que falta</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "top", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MENTOR DE IA",
+      "tag": "POR ONDE COMEÇAR",
+      "titulo": "PERGUNTE {g}QUAL ÁREA VEM PRIMEIRO{/g}",
+      "texto": "O mentor de IA olha <b>seu painel e suas revisões</b> e responde o que priorizar.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "AS PROVAS DE 2026 {g}AJUDAM EM 2027{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Caderno de erros", "texto": "a errada volta pra revisão"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Desempenho por área", "texto": "onde você errou mais"},
+          {"titulo": "Mentor de IA", "texto": "diz por onde começar"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
