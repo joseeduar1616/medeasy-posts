@@ -1,0 +1,94 @@
+{
+  "id": "2026-12-24-plantao-dia-24",
+  "legenda": "Plantão no dia 24 e as únicas brechas são 3 pausas de 15 minutos? 🏥\n\nA ceia fica pra depois, o celular fica no bolso e o estudo parece que vai ficar pra janeiro. Só que 15 minutos bem usados ainda contam.\n\nNo Cadência Med dá pra fazer uma pausa com os flashcards que a IA montou do seu PDF, outra com a revisão que venceu hoje, e na última perguntar pro mentor de IA, por voz, o que fica pro dia 26.\n\nManda pra quem também tá de plantão hoje 📌\n\nPlantão no dia 24 ou no dia 31? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #plantao",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PLANTÃO",
+      "tag": "24/12, 19H",
+      "titulo": "PLANTÃO NO DIA 24 E {g}SÓ 3 PAUSAS{/g}",
+      "texto": "Arrasta pra ver <b>o que cabe em 15 minutos</b>.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "NOITE DE NATAL",
+      "titulo": "A NOITE É LONGA E {g}AS BRECHAS SÃO CURTAS{/g}",
+      "texto": "Entre um paciente e outro sobram poucos minutos. <b>Não dá pra abrir a aula inteira</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Exemplo: plantão do dia 24",
+        "itens": [
+          {"titulo": "Pausa das 21h", "sub": "15 minutos", "selo": "livre", "cor": "#A86BFF", "cor_selo": "rgba(70,217,245,.14)", "cor_texto": "#1BA9C6"},
+          {"titulo": "Pausa da meia-noite", "sub": "15 minutos", "selo": "livre", "cor": "#46D9F5", "cor_selo": "rgba(70,217,245,.14)", "cor_texto": "#1BA9C6"},
+          {"titulo": "Pausa das 3h", "sub": "15 minutos", "selo": "livre", "cor": "#F5A524", "cor_selo": "rgba(70,217,245,.14)", "cor_texto": "#1BA9C6"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "15 MINUTOS",
+      "titulo": "SEM PLANO, A PAUSA {g}VIRA ROLAR O FEED{/g}",
+      "texto": "Você pega o celular sem saber o que estudar e <b>os 15 minutos acabam</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "As 3 pausas do plantão",
+        "itens": [
+          {"texto": "Flashcards do dia", "feito": false},
+          {"texto": "A revisão que venceu hoje", "feito": false},
+          {"texto": "Perguntar o que fica pro dia 26", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "PAUSA 1",
+      "titulo": "OS FLASHCARDS {g}JÁ ESTÃO PRONTOS{/g}",
+      "texto": "A IA monta os cartões do seu PDF. Na pausa <b>você só responde</b>.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "PAUSA 2",
+      "tag": "REVISÃO DO DIA",
+      "titulo": "SÓ A REVISÃO {g}QUE VENCEU HOJE{/g}",
+      "texto": "A escada de revisão mostra o que é de hoje. <b>Uma revisão cabe na pausa</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "PAUSA 3",
+      "tag": "MENTOR DE IA",
+      "titulo": "PERGUNTE POR VOZ {g}O QUE FICA PRO DIA 26{/g}",
+      "texto": "O mentor de IA olha <b>seu painel e suas revisões</b> e responde o que priorizar.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "TESTE GRÁTIS",
+      "tag": "NO CADÊNCIA MED",
+      "titulo": "3 PAUSAS DE 15 MINUTOS {g}AINDA CONTAM{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Flashcards com IA", "texto": "montados a partir do seu PDF"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Mentor de IA por voz", "texto": "diz o que priorizar"},
+          {"titulo": "Foco com pomodoro", "texto": "a hora estudada conta sozinha"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
