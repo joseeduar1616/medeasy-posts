@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-25-revisoes-natal",
+  "legenda": "Natal e as revisões vencidas acumulando no app? Dá pra zerar sem virar a noite 🎄\n\nFim de ano tem ceia, visita e viagem. A revisão de um dia fica pro outro, e quando você olha tem uma fila inteira esperando.\n\nOs 4 passos: ver as vencidas na escada de revisão, começar pelas mais antigas, usar os flashcards no lugar de rever a aula inteira e pedir pro mentor de IA distribuir o resto na semana. No Cadência Med fica tudo no mesmo app.\n\nSalva esse post pra semana que vem e manda pra quem também está com a fila de revisões cheia 📌\n\nQuantas revisões venceram hoje aí? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #revisaoespacada",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "SEXTA, NATAL",
+      "titulo": "NATAL E AS REVISÕES {g}VENCIDAS ACUMULANDO{/g}",
+      "texto": "4 passos pra <b>zerar sem virar a noite</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "OS 4 PASSOS",
+      "titulo": "COMO ZERAR {g}A FILA{/g}",
+      "texto": "Um passo de cada vez, <b>sem largar a ceia</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Revisão acumulada",
+        "itens": [
+          {"titulo": "Ver as vencidas na escada", "sub": "um toque em só os atrasados", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Começar pelas mais antigas", "sub": "elas esperam há mais tempo", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Flashcards no lugar da aula", "sub": "sem rever a aula inteira", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Pedir pro mentor de IA dividir", "sub": "o resto vai pra semana", "selo": "4", "cor": "#46D9F5"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "TUDO DE UMA VEZ",
+      "titulo": "VIRAR A NOITE {g}PESA NA SEMANA{/g}",
+      "texto": "Revisar tudo de uma vez no dia 26 <b>deixa os dias seguintes no cansaço</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Semana do Natal",
+        "itens": [
+          {"texto": "Ceia com a família", "feito": true},
+          {"texto": "Presentes entregues", "feito": true},
+          {"texto": "Revisões que venceram", "feito": false},
+          {"texto": "Plano pra semana que vem", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "AS MAIS ANTIGAS",
+      "titulo": "A ESCADA MOSTRA {g}O QUE VENCEU{/g}",
+      "texto": "Você vê <b>quais aulas estão atrasadas</b> e começa pelas que esperam há mais tempo.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "FLASHCARDS",
+      "tag": "DO SEU PDF",
+      "titulo": "OS CARTÕES NO LUGAR {g}DA AULA INTEIRA{/g}",
+      "texto": "A IA monta os flashcards <b>do PDF da aula</b> e a revisão cabe numa pausa.",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "center", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MENTOR DE IA",
+      "tag": "O QUE SOBROU",
+      "titulo": "O MENTOR DE IA {g}DIVIDE O RESTO{/g}",
+      "texto": "Pergunta como encaixar o que sobrou <b>na semana que vem</b>. Ele olha seu painel e responde.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA SEMANA QUE VEM",
+      "titulo": "FILA CHEIA? {g}UM PASSO DE CADA VEZ{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Flashcards com IA", "texto": "montados do seu PDF"},
+          {"titulo": "Mentor de IA por voz", "texto": "divide o que sobrou na semana"},
+          {"titulo": "Foco com pomodoro", "texto": "25 minutos por vez"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
