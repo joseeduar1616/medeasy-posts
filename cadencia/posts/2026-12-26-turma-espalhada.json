@@ -1,0 +1,181 @@
+{
+  "id": "2026-12-26-turma-espalhada",
+  "legenda": "A turma do internato no recesso: cada um numa cidade e o grupo só manda foto da ceia 🏖️\n\nNo recesso ninguém vê se você estudou. Um dia vira dois, dois viram a semana, e em janeiro todo mundo volta no mesmo lugar onde parou.\n\nNa sala com os amigos do Cadência Med o ranking é por horas líquidas. Cada um liga o pomodoro no Foco de onde estiver, o tempo conta sozinho e a turma vê quem estudou hoje. A agenda da semana guarda a viagem e a hora do estudo no mesmo lugar.\n\nManda esse post no grupo da turma e chama todo mundo pra mesma sala 📌\n\nE aí, em que cidade você tá passando o recesso? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #estudoemgrupo",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "SÁBADO, 9H",
+      "titulo": "A TURMA DO INTERNATO, {g}CADA UM NUMA CIDADE{/g}",
+      "texto": "E o ritmo de estudo <b>ficou espalhado junto</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "foco",
+        "altura": 380,
+        "foco": "top"
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O RECESSO",
+      "tag": "NO GRUPO DA TURMA",
+      "titulo": "O GRUPO VIROU {g}ÁLBUM DE VIAGEM{/g}",
+      "texto": "Todo mundo jurou que ia estudar. <b>Ninguém sabe quem estudou</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Grupo da turma no recesso",
+        "itens": [
+          {
+            "titulo": "Foto da praia",
+            "sub": "\"hoje é folga, amanhã eu estudo\"",
+            "selo": "SEG",
+            "cor": "#46D9F5"
+          },
+          {
+            "titulo": "Foto da ceia",
+            "sub": "\"depois do Natal eu volto\"",
+            "selo": "QUI",
+            "cor": "#F5A524"
+          },
+          {
+            "titulo": "Foto da estrada",
+            "sub": "\"na volta eu pego firme\"",
+            "selo": "SÁB",
+            "cor": "#A86BFF"
+          },
+          {
+            "titulo": "Silêncio sobre o estudo",
+            "sub": "cada um no seu canto",
+            "selo": "?",
+            "cor": "#F2557A"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "JANEIRO CHEGA",
+      "titulo": "SOZINHO, O RECESSO {g}VIRA FÉRIAS INTEIRAS{/g}",
+      "texto": "Sem ninguém do lado, <b>um dia parado vira a semana</b> e o primeiro rodízio começa com tudo atrasado.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "A semana do recesso",
+        "itens": [
+          {
+            "texto": "Viagem pra casa da família",
+            "feito": true
+          },
+          {
+            "texto": "Ceia de Natal",
+            "feito": true
+          },
+          {
+            "texto": "Um pomodoro por dia",
+            "feito": false
+          },
+          {
+            "texto": "Saber quanto a turma estudou",
+            "feito": false
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "A MESMA SALA",
+      "titulo": "LONGE, MAS {g}NA MESMA SALA{/g}",
+      "texto": "Na sala com os amigos o ranking é por <b>horas líquidas</b>. A turma vê quem estudou, de qualquer cidade.",
+      "ui": {
+        "tipo": "barras",
+        "titulo": "Ranking da sala (exemplo)",
+        "itens": [
+          {
+            "nome": "Amiga 1",
+            "valor": 0.9,
+            "rotulo": "2h"
+          },
+          {
+            "nome": "Você",
+            "valor": 0.75,
+            "rotulo": "1h40"
+          },
+          {
+            "nome": "Amigo 2",
+            "valor": 0.55,
+            "rotulo": "1h15"
+          },
+          {
+            "nome": "Amigo 3",
+            "valor": 0.25,
+            "rotulo": "35min"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "FOCO E HOJE",
+      "tag": "DA CASA DA AVÓ",
+      "titulo": "UM POMODORO E {g}O DIA APARECE NA TELA{/g}",
+      "texto": "25 minutos no Foco, de onde estiver. A tela Hoje mostra o tempo estudado e os <b>dias seguidos</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "hoje",
+        "altura": 520,
+        "foco": "top"
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "AGENDA",
+      "tag": "VIAGEM E ESTUDO",
+      "titulo": "A VIAGEM E O ESTUDO {g}NA MESMA AGENDA{/g}",
+      "texto": "Monta a semana com a estrada, a folga e a hora do pomodoro. <b>Junto com o Google Agenda</b>.",
+      "ui": {
+        "tipo": "print",
+        "imagem": "rotina",
+        "altura": 520,
+        "foco": "top",
+        "nota": "Agenda da semana"
+      }
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "MANDA NO GRUPO",
+      "tag": "PRA TURMA DO INTERNATO",
+      "titulo": "CADA UM NUMA CIDADE, {g}TODO MUNDO ESTUDANDO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {
+            "titulo": "Salas com amigos",
+            "texto": "ranking por horas líquidas"
+          },
+          {
+            "titulo": "Foco com pomodoro",
+            "texto": "cada sessão registrada"
+          },
+          {
+            "titulo": "Tela Hoje",
+            "texto": "tempo do dia e da semana"
+          },
+          {
+            "titulo": "Agenda da semana",
+            "texto": "junto com o Google Agenda"
+          }
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
