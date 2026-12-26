@@ -41,6 +41,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v32.js` | Meme animado: POV domingo 20h, recesso, e o Foco mostra quanto você estudou hoje, carimbo RECESSO e a tela real do Foco | 11,5 s |
 | `v33.js` | Meme animado: POV voltando do hospital a pé e perguntando em voz alta o que estudar hoje, carimbo POR VOZ e a tela real do mentor de IA | 11,5 s |
 | `v34.js` | Meme animado: POV dia 24, 22h, de plantão e o hospital em silêncio, carimbo DIA 24 e a tela real do Foco com 25:00 | 11,5 s |
+| `v35.js` | Meme animado de nicho: POV você disse "a revisão do internato eu faço em janeiro", carimbo JANEIRO e a tela real da escada de revisão | 11,5 s |
 
 ## Como gerar
 
