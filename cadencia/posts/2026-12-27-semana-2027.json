@@ -1,0 +1,97 @@
+{
+  "id": "2026-12-27-semana-2027",
+  "legenda": "2027 começa na sexta e a sua semana ainda está em branco? Dá pra montar ela hoje à noite 🗓️\n\nVolta de viagem, plantões de janeiro e cursinho começando, tudo na mesma semana. Quem deixa pra decidir na hora acaba perdendo os primeiros dias do ano.\n\nOs 5 passos: pôr a viagem de volta e os plantões na agenda com o Google Agenda, pedir pro mentor de IA encaixar o estudo, fazer as revisões vencidas primeiro, um pomodoro por dia no Foco e olhar a tela Hoje no domingo seguinte. No Cadência Med fica tudo no mesmo app.\n\nSalva esse post pra hoje à noite e manda pra quem também vai começar 2027 com a semana em branco 📌\n\nQual o seu primeiro compromisso de 2027? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #planejamento2027",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "DOMINGO, 21H",
+      "titulo": "2027 COMEÇA SEXTA E {g}A SEMANA EM BRANCO{/g}",
+      "texto": "5 passos pra <b>montar ela hoje</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "OS 5 PASSOS",
+      "titulo": "A PRIMEIRA SEMANA {g}DE 2027{/g}",
+      "texto": "Leva uns minutos e <b>deixa a sexta pronta</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Semana de 2027",
+        "itens": [
+          {"titulo": "Viagem e plantões na agenda", "sub": "com o Google Agenda", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Mentor de IA encaixa o estudo", "sub": "nos horários que sobram", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Revisões vencidas primeiro", "sub": "antes de aula nova", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Um pomodoro por dia no Foco", "sub": "25 minutos já contam", "selo": "4", "cor": "#46D9F5"},
+          {"titulo": "Tela Hoje no domingo seguinte", "sub": "ver como a semana foi", "selo": "5", "cor": "#FFB547"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "DECIDIR NA HORA",
+      "titulo": "SEMANA EM BRANCO {g}VIRA SEMANA PERDIDA{/g}",
+      "texto": "Sem nada marcado, a viagem e o plantão <b>ocupam os primeiros dias do ano</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Fim de dezembro",
+        "itens": [
+          {"texto": "Réveillon combinado", "feito": true},
+          {"texto": "Passagem de volta comprada", "feito": true},
+          {"texto": "Plantões de janeiro na agenda", "feito": false},
+          {"texto": "Estudo da primeira semana", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "OS HORÁRIOS LIVRES",
+      "titulo": "O MENTOR DE IA {g}ENCAIXA O ESTUDO{/g}",
+      "texto": "Com a viagem e os plantões na agenda, ele olha seu painel e diz <b>o que estudar em cada buraco</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "REVISÕES",
+      "tag": "ANTES DE AULA NOVA",
+      "titulo": "AS VENCIDAS {g}VÊM PRIMEIRO{/g}",
+      "texto": "A escada de revisão mostra <b>o que venceu no fim de ano</b> pra você começar 2027 em dia.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "FOCO",
+      "tag": "UM POR DIA",
+      "titulo": "UM POMODORO {g}POR DIA{/g}",
+      "texto": "25 minutos no Foco e a sessão <b>fica registrada</b> pra você ver no domingo.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 520, "foco": "top"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA HOJE À NOITE",
+      "titulo": "2027 COMEÇA {g}COM A SEMANA PRONTA{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Agenda com Google Agenda", "texto": "viagem, plantão e estudo juntos"},
+          {"titulo": "Mentor de IA por voz", "texto": "encaixa o estudo na semana"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Foco com pomodoro", "texto": "25 minutos por vez"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
