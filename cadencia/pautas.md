@@ -208,4 +208,4 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 ~~60. A2 · POV: dia 24, 22h, de plantão e o hospital em silêncio. Abre na cena, carimbo "DIA 24" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos. Fecha repetindo a primeira frase~~ *(saiu em 24/12)*
 ~~61. A1 · Eu abrindo o Cadência Med no **dia 25** e a **revisão de hoje** é uma só. Tela: revisoes. Legenda: "Marca quem abriu o app no Natal"~~ *(saiu em 25/12)*
 ~~62. A2 · (nicho) POV: você disse "a revisão do internato eu faço em janeiro". Abre na cena, carimbo "JANEIRO" aos 2 s, aos 4 s a escada de revisão do Cadência Med (1 semana, 1 mês, 2, 4 e 6 meses). Fecha repetindo a primeira frase. Substitui o 10~~ *(saiu em 26/12)*
-63. A1 · Eu montando a **primeira semana de 2027** no Cadência Med enquanto a turma decide o **réveillon**. Tela: rotina. Legenda: "Marca quem passa o réveillon de plantão"
+~~63. A1 · Eu montando a **primeira semana de 2027** no Cadência Med enquanto a turma decide o **réveillon**. Tela: rotina. Legenda: "Marca quem passa o réveillon de plantão"~~ *(saiu em 27/12)*
