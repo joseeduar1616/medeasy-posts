@@ -216,7 +216,7 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 ~~61. A1 · Eu abrindo o Cadência Med no **dia 25** e a **revisão de hoje** é uma só. Tela: revisoes. Legenda: "Marca quem abriu o app no Natal"~~ *(saiu em 25/12)*
 ~~62. A2 · (nicho) POV: você disse "a revisão do internato eu faço em janeiro". Abre na cena, carimbo "JANEIRO" aos 2 s, aos 4 s a escada de revisão do Cadência Med (1 semana, 1 mês, 2, 4 e 6 meses). Fecha repetindo a primeira frase. Substitui o 10~~ *(saiu em 26/12)*
 ~~63. A1 · Eu montando a **primeira semana de 2027** no Cadência Med enquanto a turma decide o **réveillon**. Tela: rotina. Legenda: "Marca quem passa o réveillon de plantão"~~ *(saiu em 27/12)*
-64. A2 · (nicho) POV: primeira prova comentada do ano e errou todas de Preventiva. Abre na cena, carimbo "PRA ESCADA" aos 2 s, aos 4 s o caderno de erros com a escada de revisão do Cadência Med. Fecha repetindo a primeira frase
+~~64. A2 · (nicho) POV: primeira prova comentada do ano e errou todas de Preventiva. Abre na cena, carimbo "PRA ESCADA" aos 2 s, aos 4 s o caderno de erros com a escada de revisão do Cadência Med. Fecha repetindo a primeira frase~~ *(saiu em 28/12)*
 65. A1 · A turma combinando de **estudar junto em 2027** e eu já criando a **sala** no Cadência Med. Tela: foco (sem ranking). Legenda: "Marca quem vai entrar na sua sala"
 66. A2 · (nicho) POV: 23h e a escala de janeiro do internato chegou no grupo. Abre na cena, carimbo "ESCALA" aos 2 s, aos 4 s a agenda do Cadência Med com estágio e plantão. Fecha repetindo a primeira frase
 67. A1 · Eu na **virada do ano** de plantão e o **Cadência Med** já com as **revisões de janeiro** marcadas. Tela: revisoes. Legenda: "Marca quem vira o ano de plantão"
