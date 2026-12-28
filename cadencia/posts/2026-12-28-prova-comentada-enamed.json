@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-28-prova-comentada-enamed",
+  "legenda": "ENAMED no 6º ano e a ideia de fazer tudo de uma vez no fim? Dá pra ir de uma prova comentada por semana desde janeiro 📚\n\nQuem só confere o gabarito perde o melhor da prova antiga: o comentário de cada questão, inclusive das que você acertou no chute.\n\nO jeito: ler o comentário de cada questão nas provas comentadas, mandar as erradas pro caderno de erros, deixar a escada de revisão trazer elas de volta e olhar o desempenho por área pra ver onde mais errou. No Cadência Med fica tudo no mesmo app.\n\nManda pra quem também faz ENAMED em 2027 e quer começar em janeiro 📌\n\nQual área você mais erra? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #enamed",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "SEGUNDA, 8H",
+      "titulo": "UMA PROVA COMENTADA {g}POR SEMANA{/g} ATÉ O ENAMED",
+      "texto": "Começando <b>em janeiro</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "SÓ O GABARITO",
+      "titulo": "PROVA FEITA, {g}GABARITO CONFERIDO{/g} E SÓ",
+      "texto": "As erradas ficam na pasta e as certas no chute <b>passam como se você soubesse</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Depois da prova antiga",
+        "itens": [
+          {"titulo": "Nota anotada", "sub": "e a prova fechada", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Erradas sem comentário lido", "sub": "voltam a cair igual", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Certas no chute", "sub": "ninguém volta nelas", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Próxima prova", "sub": "sem saber onde errou mais", "selo": "4", "cor": "#FFB547"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "TUDO NO FIM",
+      "titulo": "DEIXAR PRO FIM DO ANO {g}NÃO CABE{/g}",
+      "texto": "Com rodízio e plantão, <b>uma prova por semana</b> cabe melhor que várias de uma vez.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Uma prova por semana",
+        "itens": [
+          {"texto": "Ler o comentário de cada questão", "feito": true},
+          {"texto": "Erradas no caderno de erros", "feito": true},
+          {"texto": "Escada de revisão trazendo de volta", "feito": false},
+          {"texto": "Desempenho por área no domingo", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "AS ERRADAS VOLTAM",
+      "titulo": "A ERRADA {g}VOLTA NA ESCADA{/g}",
+      "texto": "O que foi pro caderno de erros <b>volta pela escada de revisão</b> antes da próxima prova.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "ONDE ERROU",
+      "tag": "POR ÁREA",
+      "titulo": "O DESEMPENHO {g}MOSTRA A ÁREA{/g}",
+      "texto": "As matérias e os temas mostram <b>onde você mais errou</b> pra puxar no cronograma.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "center", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "MENTOR DE IA",
+      "tag": "POR ONDE COMEÇAR",
+      "titulo": "O MENTOR DE IA {g}DIZ A PRIORIDADE{/g}",
+      "texto": "Ele olha seu painel e diz <b>qual área atacar na semana</b>.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 520, "foco": "bottom", "nota": "Mentor de IA"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "MANDA PRA TURMA",
+      "tag": "ENAMED 2027",
+      "titulo": "UMA POR SEMANA {g}DESDE JANEIRO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Provas comentadas", "texto": "o comentário de cada questão"},
+          {"titulo": "Caderno de erros", "texto": "as erradas num lugar só"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"},
+          {"titulo": "Desempenho por área", "texto": "onde você mais erra"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
