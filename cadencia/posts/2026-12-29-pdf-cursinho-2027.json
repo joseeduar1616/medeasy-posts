@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-29-pdf-cursinho-2027",
+  "legenda": "O PDF do cronograma do cursinho de 2027 chegou e ainda está parado na pasta de downloads? Dá pra resolver hoje à noite 📄\n\nCopiar aula por aula numa planilha toma a noite inteira, e depois ainda falta encaixar plantão, estágio e revisão. Quando janeiro começa, o PDF continua lá sem virar estudo.\n\nOs 4 passos: mandar o PDF pro Cadência Med e a IA ler as aulas, juntar com o ciclo clínico se você está no internato, pôr plantões e estágio na agenda com o Google Agenda e deixar a escada de revisão rodando desde a primeira aula.\n\nSalva esse post pra quando o PDF chegar e manda pra quem também começa o cursinho em janeiro 📌\n\nQuantas aulas tem o seu cronograma? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #cronograma2027",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "TERÇA, 20H",
+      "titulo": "O PDF DO CURSINHO {g}DE 2027 CHEGOU{/g}",
+      "texto": "4 passos pra <b>a IA montar tudo</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "OS 4 PASSOS",
+      "titulo": "DO PDF {g}AO CRONOGRAMA{/g}",
+      "texto": "Leva uns minutos e <b>janeiro já começa montado</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Cronograma de 2027",
+        "itens": [
+          {"titulo": "Mandar o PDF pro app", "sub": "a IA lê as aulas e as datas", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Juntar com o ciclo clínico", "sub": "se você está no internato", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Plantões e estágio na agenda", "sub": "com o Google Agenda", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Escada de revisão ligada", "sub": "desde a primeira aula", "selo": "4", "cor": "#46D9F5"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "NA PASTA DE DOWNLOADS",
+      "titulo": "PDF PARADO {g}NÃO VIRA ESTUDO{/g}",
+      "texto": "Copiar aula por aula na planilha <b>toma a noite inteira</b> e ainda falta encaixar o plantão.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Cursinho de 2027",
+        "itens": [
+          {"texto": "Matrícula feita", "feito": true},
+          {"texto": "PDF do cronograma baixado", "feito": true},
+          {"texto": "Aulas com data marcada", "feito": false},
+          {"texto": "Plantões encaixados", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "A IA LÊ O PDF",
+      "titulo": "O CRONOGRAMA {g}SAI PRONTO{/g}",
+      "texto": "Manda o PDF do cursinho e as aulas entram com as datas. Dá pra seguir <b>o cursinho e o ciclo clínico juntos</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "center", "nota": "Cronograma"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "AGENDA",
+      "tag": "COM O GOOGLE AGENDA",
+      "titulo": "PLANTÃO E ESTÁGIO {g}NA MESMA SEMANA{/g}",
+      "texto": "Os horários do hospital entram na agenda e <b>o estudo fica nos horários que sobram</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "top", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÕES",
+      "tag": "DESDE A PRIMEIRA AULA",
+      "titulo": "A ESCADA {g}JÁ RODANDO{/g}",
+      "texto": "Cada aula vista volta em <b>1 semana, 1 mês, 2, 4 e 6 meses</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA QUANDO O PDF CHEGAR",
+      "titulo": "2027 COMEÇA {g}COM O CRONOGRAMA PRONTO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "A IA lê o PDF do cursinho", "texto": "as aulas entram com as datas"},
+          {"titulo": "Ciclo clínico junto", "texto": "cursinho e internato no mesmo plano"},
+          {"titulo": "Agenda com Google Agenda", "texto": "plantão, estágio e estudo"},
+          {"titulo": "Escada de revisão", "texto": "1 semana, 1 mês, 2, 4 e 6 meses"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
