@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-30-simulado-com-a-turma",
+  "legenda": "A turma combinou um simulado em janeiro e ninguém marcou o dia? Dá pra deixar o primeiro de 2027 já na agenda 🗓️\n\nNo grupo todo mundo topa, mas com rodízio e plantão cada um faz quando dá. A nota aparece no grupo, a prova fecha e as erradas ficam lá.\n\nO jeito: marcar o simulado com a turma na agenda, olhar o desempenho por área de cada um depois, mandar as erradas pro caderno de erros e deixar o próximo já marcado. No Cadência Med fica tudo no mesmo app.\n\nManda no grupo da turma do internato 📌\n\nQuantos da turma topam o simulado? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #simulado",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "INTERNATO",
+      "tag": "QUARTA, 19H",
+      "titulo": "PRIMEIRO SIMULADO DE 2027 {g}JÁ COM A TURMA{/g}",
+      "texto": "Marcado <b>antes do primeiro rodízio</b>.",
+      "ui": {"tipo": "print", "imagem": "hoje", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "NO GRUPO",
+      "titulo": "TODO MUNDO TOPA, {g}NINGUÉM MARCA{/g}",
+      "texto": "Com rodízio e plantão, <b>cada um faz quando dá</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "O simulado da turma",
+        "itens": [
+          {"titulo": "Combinado no grupo", "sub": "sem dia nem hora", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Metade faz na semana", "sub": "a outra metade esquece", "selo": "2", "cor": "#FFB547"},
+          {"titulo": "Nota no grupo", "sub": "e a prova fechada", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Erradas", "sub": "ninguém volta nelas", "selo": "4", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEM DATA",
+      "titulo": "SEM DATA, {g}O SIMULADO ESCORREGA{/g}",
+      "texto": "O que não está na agenda <b>fica pra semana que vem</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Simulado com a turma",
+        "itens": [
+          {"texto": "Dia e hora na agenda", "feito": true},
+          {"texto": "Desempenho por área depois", "feito": true},
+          {"texto": "Erradas no caderno de erros", "feito": false},
+          {"texto": "O próximo já marcado", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "NA AGENDA",
+      "titulo": "O SIMULADO {g}ENTRA NA AGENDA{/g}",
+      "texto": "Do lado do <b>plantão e do estágio</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "top", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "DEPOIS",
+      "tag": "POR ÁREA",
+      "titulo": "CADA UM VÊ {g}ONDE ERROU{/g}",
+      "texto": "As matérias e os temas mostram <b>a área que ficou pra trás</b>.",
+      "ui": {"tipo": "print", "imagem": "materias", "altura": 520, "foco": "center", "nota": "Matérias e temas"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "AS ERRADAS",
+      "tag": "CADERNO DE ERROS",
+      "titulo": "AS ERRADAS {g}VOLTAM NA ESCADA{/g}",
+      "texto": "Do caderno de erros, <b>a escada de revisão traz de volta</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "MANDA PRA TURMA",
+      "tag": "SIMULADO 2027",
+      "titulo": "O PRÓXIMO {g}JÁ MARCADO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Simulados com a turma", "texto": "a mesma data pra todos"},
+          {"titulo": "Desempenho por área", "texto": "onde cada um mais erra"},
+          {"titulo": "Caderno de erros", "texto": "as erradas num lugar só"},
+          {"titulo": "Agenda", "texto": "plantão, estágio e simulado"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
