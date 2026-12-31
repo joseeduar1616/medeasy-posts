@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-31-31-dezembro-3-revisoes",
+  "legenda": "31 de dezembro e a culpa de não estudar nada no último dia do ano? Dá pra fazer só o mínimo e deixar o resto do dia livre 🎉\n\nHoje tem mercado, viagem, plantão pra alguns e festa pra outros. Sentar a tarde toda não vai rolar, e tudo bem. O problema é deixar as revisões que venceram hoje acumularem e abrir janeiro com uma pilha.\n\nO mínimo do dia: só as revisões que venceram hoje, uns flashcards na fila do mercado e, se der, um pomodoro de 25 minutos no Foco. No Cadência Med a escada de revisão já mostra o que é de hoje, e o resto fica pro ano que vem.\n\nManda pra quem vai estudar no dia 31 📌\n\nPlantão ou festa no dia 31? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #reveillon",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "ÚLTIMO DIA",
+      "tag": "31/12, 10H",
+      "titulo": "31 DE DEZEMBRO E {g}SÓ 3 REVISÕES{/g}",
+      "texto": "O mínimo do dia e <b>o resto livre</b>.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "O PROBLEMA",
+      "tag": "HOJE",
+      "titulo": "O DIA 31 {g}JÁ TEM DONO{/g}",
+      "texto": "Mercado, viagem, plantão e festa. <b>Sentar a tarde toda não rola.</b>",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "O seu dia 31",
+        "itens": [
+          {"titulo": "Manhã", "sub": "mercado e fila", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Tarde", "sub": "estrada ou plantão", "selo": "2", "cor": "#FFB547"},
+          {"titulo": "Noite", "sub": "a virada", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Estudo", "sub": "ficou sem horário", "selo": "4", "cor": "#F2557A"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "1º DE JANEIRO",
+      "titulo": "PULAR TUDO {g}VIRA PILHA EM JANEIRO{/g}",
+      "texto": "A revisão que vence hoje <b>não some</b>. Ela espera você no ano novo.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "O mínimo do dia 31",
+        "itens": [
+          {"texto": "Só as revisões de hoje", "feito": true},
+          {"texto": "Flashcards na fila", "feito": true},
+          {"texto": "Um pomodoro, se der", "feito": false},
+          {"texto": "O resto do dia livre", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "SÓ AS DE HOJE",
+      "titulo": "FAZ SÓ {g}O QUE VENCEU HOJE{/g}",
+      "texto": "A escada de revisão mostra <b>o que é de hoje</b> e o resto fica pra depois.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "center", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "NA FILA",
+      "tag": "NO CELULAR",
+      "titulo": "FLASHCARD {g}NA FILA DO MERCADO{/g}",
+      "texto": "A IA monta os cartões do PDF da aula. <b>Você só passa o dedo.</b>",
+      "ui": {"tipo": "print", "imagem": "cartoes_ia", "altura": 520, "foco": "top", "nota": "Flashcards com IA"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "SE DER",
+      "tag": "25 MINUTOS",
+      "titulo": "UM POMODORO {g}E FECHOU O ANO{/g}",
+      "texto": "25 minutos no Foco <b>antes de sair</b>. Se não der, tudo bem.",
+      "ui": {"tipo": "print", "imagem": "foco", "altura": 520, "foco": "top", "nota": "Foco"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "MANDA PRA ALGUÉM",
+      "tag": "FELIZ 2027",
+      "titulo": "O MÍNIMO {g}E O RESTO LIVRE{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Escada de revisão", "texto": "só o que venceu hoje"},
+          {"titulo": "Flashcards com IA", "texto": "montados do PDF da aula"},
+          {"titulo": "Foco", "texto": "pomodoro de 25 minutos"},
+          {"titulo": "Mentor de IA", "texto": "o que fazer quando voltar"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
