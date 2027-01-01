@@ -44,6 +44,7 @@ Termina sempre no cartão "Teste 3 dias grátis · sem cartão · cadenciamed.co
 | `v35.js` | Meme animado de nicho: POV você disse "a revisão do internato eu faço em janeiro", carimbo JANEIRO e a tela real da escada de revisão | 11,5 s |
 | `v36.js` | Meme animado de nicho: POV primeira prova comentada do ano e errou todas de Preventiva, carimbo PRA ESCADA e a tela real da escada de revisão | 11,5 s |
 | `v37.js` | Meme animado de nicho: POV 23h e a escala de janeiro do internato chegou no grupo, carimbo ESCALA e a tela real da agenda da semana | 11,5 s |
+| `v38.js` | Meme animado: POV 1º de janeiro, 15h, abrindo o app pela primeira vez no ano, carimbo 2027 e a tela real Hoje com a meta do dia | 11,5 s |
 
 ## Como gerar
 
