@@ -1,0 +1,97 @@
+{
+  "id": "2027-01-01-5-coisas-antes-de-segunda",
+  "legenda": "1º de janeiro, feriado, e segunda já começa o rodízio ou o cursinho? Dá pra deixar o app pronto hoje, sem pressa 🗓️\n\nQuem deixa pra arrumar tudo na segunda de manhã perde a primeira semana do ano tentando lembrar a data da prova, o plantão de quinta e o que ficou de revisão.\n\nAs 5 coisas: pôr a data da prova no cronograma, marcar os plantões de janeiro na agenda com o Google Agenda, criar a sala com os amigos, zerar as revisões vencidas e perguntar pro mentor de IA por onde começar a semana. No Cadência Med fica tudo no mesmo app.\n\nSalva esse post pra hoje e manda pra quem também começa segunda 📌\n\nQue horas você abriu o app hoje? Conta aqui 👇\n\nTeste 3 dias grátis, sem cartão. Link na bio 👉 cadenciamed.com.br\n\n#residenciamedica #medicina #estudantedemedicina #internato #janeiro2027",
+  "slides": [
+    {
+      "tipo": "capa",
+      "tema": "degrade",
+      "direita": "PRA SALVAR",
+      "tag": "SEXTA, FERIADO",
+      "titulo": "1º DE JANEIRO: {g}5 COISAS ANTES DE SEGUNDA{/g}",
+      "texto": "Deixa o app <b>pronto hoje</b>, sem pressa.",
+      "ui": {"tipo": "print", "imagem": "assistente", "altura": 380, "foco": "top"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A LISTA",
+      "tag": "AS 5 COISAS",
+      "titulo": "O APP PRONTO {g}PRA SEGUNDA{/g}",
+      "texto": "Leva uns minutos e <b>a semana já começa no lugar</b>.",
+      "ui": {
+        "tipo": "lista",
+        "titulo": "Antes de segunda",
+        "itens": [
+          {"titulo": "Data da prova no cronograma", "sub": "o plano conta a partir dela", "selo": "1", "cor": "#2DD4A0"},
+          {"titulo": "Plantões de janeiro na agenda", "sub": "com o Google Agenda", "selo": "2", "cor": "#F2557A"},
+          {"titulo": "Sala com os amigos", "sub": "horas líquidas de cada um", "selo": "3", "cor": "#A86BFF"},
+          {"titulo": "Revisões vencidas zeradas", "sub": "o que ficou do fim de ano", "selo": "4", "cor": "#46D9F5"},
+          {"titulo": "Mentor de IA diz por onde começar", "sub": "a primeira semana do ano", "selo": "5", "cor": "#FFB547"}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "E AÍ",
+      "tag": "SEGUNDA, 7H",
+      "titulo": "ARRUMAR NA SEGUNDA {g}COME A SEMANA{/g}",
+      "texto": "O rodízio começa e você ainda está <b>procurando o plantão de quinta</b>.",
+      "ui": {
+        "tipo": "checklist",
+        "titulo": "Segunda de manhã",
+        "itens": [
+          {"texto": "Jaleco separado", "feito": true},
+          {"texto": "Escala do rodízio no grupo", "feito": true},
+          {"texto": "Plantões na agenda", "feito": false},
+          {"texto": "O que estudar nessa semana", "feito": false}
+        ]
+      }
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "A VIRADA",
+      "tag": "COMEÇA PELA DATA",
+      "titulo": "A DATA DA PROVA {g}NO CRONOGRAMA{/g}",
+      "texto": "Escolha o cronograma de residência, o do ciclo clínico ou os dois, e <b>o plano se organiza até a prova</b>.",
+      "ui": {"tipo": "print", "imagem": "cronograma", "altura": 520, "foco": "top", "nota": "Cronograma"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "escuro",
+      "direita": "AGENDA",
+      "tag": "JANEIRO INTEIRO",
+      "titulo": "OS PLANTÕES {g}NA AGENDA{/g}",
+      "texto": "Com o Google Agenda, plantão, aula e estudo ficam <b>na mesma semana</b>.",
+      "ui": {"tipo": "print", "imagem": "rotina", "altura": 520, "foco": "top", "nota": "Agenda da semana"}
+    },
+    {
+      "tipo": "passo",
+      "tema": "claro",
+      "direita": "REVISÕES",
+      "tag": "ZERAR HOJE",
+      "titulo": "AS VENCIDAS {g}FICAM EM 2026{/g}",
+      "texto": "A escada de revisão mostra <b>o que venceu no fim de ano</b> pra segunda começar em dia.",
+      "ui": {"tipo": "print", "imagem": "revisoes", "altura": 520, "foco": "top", "nota": "Escada de revisão"}
+    },
+    {
+      "tipo": "final",
+      "tema": "claro",
+      "direita": "SALVA ESSE",
+      "tag": "PRA HOJE",
+      "titulo": "SEGUNDA CHEGA {g}COM O APP PRONTO{/g}",
+      "ui": {
+        "tipo": "recursos",
+        "itens": [
+          {"titulo": "Cronograma até a prova", "texto": "residência, ciclo clínico ou os dois"},
+          {"titulo": "Agenda com Google Agenda", "texto": "plantão, aula e estudo juntos"},
+          {"titulo": "Salas com amigos", "texto": "ranking por horas líquidas"},
+          {"titulo": "Mentor de IA por voz", "texto": "diz por onde começar"}
+        ]
+      },
+      "botao": "Teste 3 dias grátis",
+      "site": "SEM CARTÃO · LINK NA BIO"
+    }
+  ]
+}
