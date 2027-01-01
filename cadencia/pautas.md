@@ -220,6 +220,6 @@ A1 = meme com tela do app (foto). A2 = meme animado (Reel). Marque `~~...~~ *(sa
 ~~65. A1 · A turma combinando de **estudar junto em 2027** e eu já criando a **sala** no Cadência Med. Tela: foco (sem ranking). Legenda: "Marca quem vai entrar na sua sala"~~ *(saiu em 29/12)*
 ~~66. A2 · (nicho) POV: 23h e a escala de janeiro do internato chegou no grupo. Abre na cena, carimbo "ESCALA" aos 2 s, aos 4 s a agenda do Cadência Med com estágio e plantão. Fecha repetindo a primeira frase~~ *(saiu em 30/12)*
 ~~67. A1 · Eu na **virada do ano** de plantão e o **Cadência Med** já com as **revisões de janeiro** marcadas. Tela: revisoes. Legenda: "Marca quem vira o ano de plantão"~~ *(saiu em 31/12)*
-68. A2 · POV: 1º de janeiro, 15h, abrindo o app pela primeira vez no ano. Abre na cena, carimbo "2027" aos 2 s, aos 4 s a tela Hoje do Cadência Med com o plano do dia. Fecha repetindo a primeira frase
+~~68. A2 · POV: 1º de janeiro, 15h, abrindo o app pela primeira vez no ano. Abre na cena, carimbo "2027" aos 2 s, aos 4 s a tela Hoje do Cadência Med com o plano do dia. Fecha repetindo a primeira frase~~ *(saiu em 01/01)*
 69. A1 · (nicho) Eu na véspera do **primeiro rodízio** pedindo pro **mentor de IA** do Cadência Med, **por voz**, o que revisar. Tela: assistente. Legenda: "Marca quem começa rodízio segunda"
 70. A2 · POV: primeira semana do ano e um pomodoro por dia, todo dia. Abre na cena, carimbo "TODO DIA" aos 2 s, aos 4 s o Foco do Cadência Med com 25 minutos. Fecha repetindo a primeira frase
